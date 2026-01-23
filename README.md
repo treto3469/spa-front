@@ -1,8 +1,5 @@
-![solinftec](http://www.solinftec.com/assets/vendor/logo-intro-app/assets/logo.png)
 # Agricultural Planning System (SPA)
 
-[![vuetify](https://vuetifyjs.com/apple-touch-icon-57x57.png)](https://vuetifyjs.com)
-[![vue](https://vuejs.org/images/icons/apple-icon-57x57.png)](https://vuejs.org)
 ## Project setup
 ```
 npm install
