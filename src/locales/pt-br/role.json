@@ -1,0 +1,49 @@
+{
+  "role": {
+    "notification": {
+      "save": "Função adicionada com sucesso",
+      "edit": "Função editada com sucesso",
+      "error": "Função removida com sucesso",
+      "errorError": "Não foi possível excluir a função",
+      "editError": "Não foi possível editar a função",
+      "saveError": "Não foi possível salvar a função",
+      "listError": "Erro ao carregar a lista de funções"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Função",
+      "name": "Nome",
+      "write": "Write",
+      "read": "Lendo",
+      "action": "Ações",
+      "mod": "Modificado",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir essa função",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Enterprise": "Empresa",
+      "Agriculture": "Agricultura",
+      "Analysis": "Análise",
+      "Asset": "Ativo",
+      "Configuration": "Configuração",
+      "Inventory": "Inventário",
+      "Location": "Location",
+      "Nomenclature": "Nomenclatura",
+      "Project": "Planejamento",
+      "Security": "Segurança"
+    }
+  }
+}

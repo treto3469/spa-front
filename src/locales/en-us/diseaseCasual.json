@@ -1,0 +1,35 @@
+{
+  "diseaseCasual": {
+    "notification": {
+      "save": "Causal agent successfully added",
+      "edit": "Causal agent edited successfully",
+      "error": "Causal agent successfully removed",
+      "errorError": "The address could not be deleted",
+      "editError": "The address could not be edited",
+      "saveError": "The address could not be saved",
+      "listError": "Error loading causal agent list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Causal agent",
+      "name": "Scientific name of the causative agent",
+      "action": "Actions",
+      "modify": "Modified",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Causal agent's scientific name"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that Causal Agent",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

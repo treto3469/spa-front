@@ -1,0 +1,46 @@
+{
+  "plagueStatus": {
+    "notification": {
+      "save": "Status adicionado com sucesso",
+      "edit": "Status editado com sucesso",
+      "error": "Status removido com sucesso",
+      "errorError": "O estado não pôde ser excluído",
+      "editError": "O Estado não pôde ser editado",
+      "saveError": "O estado não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de status"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Status",
+      "name": "Nome",
+      "insectStatus": "Status do erro",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "insectStatus": "Status do erro",
+      "image": "Imagem do estado da praga"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse estado",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Egg": "Ovo",
+      "Larvae": "Larva",
+      "Nymph": "Ninfa",
+      "Pupa": "Pupa",
+      "Colony": "Colônia",
+      "Adult": "Adulto",
+      "Naiad": "Náiade"
+    }
+  }
+}

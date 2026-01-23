@@ -1,0 +1,207 @@
+@import "assets/css/weather-icons.min.css";
+@import "~mapbox-gl/dist/mapbox-gl.css";
+@import "~@mapbox/mapbox-gl-draw/dist/mapbox-gl-draw.css";
+@import "~@mapbox/mapbox-gl-geocoder/dist/mapbox-gl-geocoder.css";
+// Base
+.containerMap {
+  height: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: 100%;
+}
+
+// Page transition
+
+.router-transitions {
+  opacity: 1;
+  transition: opacity .2s;
+
+  body.app-loading & {
+    opacity: .75;
+  }
+}
+
+// Tables
+//
+
+table.b-table > thead > tr > th.sorting,
+table.b-table > tfoot > tr > th.sorting {
+  padding-right: 2rem;
+}
+
+[dir=rtl] .b-table > thead > tr > th.sorting,
+[dir=rtl] .b-table > tfoot > tr > th.sorting {
+  padding-left: 2rem;
+
+  &:before {
+    right: auto;
+    left: .75em;
+  }
+
+  &:after {
+    right: auto;
+    left: .25em;
+  }
+}
+
+table.b-table > thead {
+  > tr > th:focus {
+    outline: 0;
+    text-decoration: underline;
+  }
+
+  > tr > th.sorting::before,
+  > tr > th.sorting::after {
+    bottom: auto !important;
+    padding-bottom: 0 !important;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  -webkit-border-radius: 7px;
+  border-radius: 7px;
+  background: #2674b4;
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.5);
+}
+
+::-webkit-scrollbar-thumb:window-inactive {
+  background: #2674b4;
+}
+
+// STATUS ORDERS BADGES
+.order-status-default {
+  background-color: yellow;
+  color: white;
+}
+
+.order-status-pending {
+  background-color: grey;
+  color: white;
+}
+
+.order-status-progress {
+  background-color: #0774b4;
+  color: white;
+}
+
+.order-status-canceled {
+  background-color: red;
+  color: white;
+}
+
+.order-status-close {
+  background-color: #02BC77;
+  color: white;
+}
+
+// STATUS ORDERS CIRCLE
+.order-default {
+  color: yellow;
+}
+
+.order-pending {
+  color: grey;
+}
+
+.order-progress {
+  color: #0774b4;
+}
+
+.order-canceled {
+  color: red;
+}
+
+.order-close {
+  color: #02BC77;
+}
+
+.required {
+  label::after {
+    content: " *";
+    color: red;
+  }
+}
+
+.search {
+  max-width: 350px;
+}
+
+.v-card__title {
+  padding: 10px 16px;
+}
+
+.card-action {
+  background: #f3f3f3;
+  height: 52px;
+}
+
+.add-buttom {
+  .v-input__append-outer {
+    button {
+      background: #1976d2;
+      border-color: #1976d2;
+      color: #ffffff !important;
+      padding: 3px;
+      font-size: 32px;
+      box-shadow: 0 3px 1px -2px rgba(0, 0, 0, .2), 0 2px 2px 0 rgba(0, 0, 0, .14), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    }
+  }
+}
+
+.v-data-footer {
+  background: #f3f3f3;
+
+  .v-data-footer__select {
+    .v-input__control {
+      background-color: white;
+      font-weight: 600;
+      border: solid rgba(0, 0, 0, .42) 1px;
+
+      .v-select__slot {
+        .v-select__selections {
+          .v-select__selection.v-select__selection--comma {
+            padding-left: 9px;
+            padding-right: 6px;
+          }
+        }
+
+        .v-input__append-inner {
+          border-left: solid rgba(0, 0, 0, .42) 1px;
+        }
+      }
+    }
+  }
+
+  .v-data-footer__icons-before,
+  .v-data-footer__icons-after {
+    background-color: white;
+    margin: 0 5px;
+    box-shadow: 0 3px 1px -2px rgba(0, 0, 0, .2), 0 2px 2px 0 rgba(0, 0, 0, .14), 0 1px 5px 0 rgba(0, 0, 0, .12) !important;
+
+    button {
+      height: 30px;
+      width: 30px;
+      margin: 1px 3px !important;
+    }
+  }
+}
+
+.full-width-table {
+  margin: 0 -24px;
+}
+
+.currency-disabled {
+  pointer-events: none;
+}

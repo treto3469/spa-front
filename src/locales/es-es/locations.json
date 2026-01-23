@@ -1,0 +1,50 @@
+{
+  "locations": {
+    "notification": {
+      "save": "Localización adicionado(a) satisfactoriamente",
+      "edit": "Localización editado(a) satisfactoriamente",
+      "error": "Localización eliminado(a) satisfactoriamente",
+      "errorError": "La localización no pudo ser eliminado(a)",
+      "editError": "La localización no pudo ser editado(a)",
+      "saveError": "La localización no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de localización"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Localización",
+      "action": "Acciones",
+      "name": "Nombre",
+      "farmName": "Nombre Granja",
+      "farmCode": "Código Granja",
+      "zoneCode": "Zona",
+      "fieldCode": "Campo",
+      "area": "Área",
+      "planArea": "Área Planificada",
+      "realArea": "Área Real",
+      "progress": "Progreso",
+      "measurementUnitName": "Unidad de Medida",
+      "new": "Nueva {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "farmName": "Nombre Granja",
+      "farmCode": "Código Granja",
+      "zoneCode": "Zona",
+      "fieldCode": "Campo",
+      "area": "Área",
+      "measurementUnitName": "Unidad de Medida"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "importTitle": "Importar ubicaciones adicionales",
+      "message": "Esta seguro que desea eliminar este(a) localización",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

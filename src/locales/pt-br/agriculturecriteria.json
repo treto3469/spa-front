@@ -1,0 +1,45 @@
+{
+  "agriculturalCriteria": {
+    "notification": {
+      "save": "Critérios adicionados com sucesso",
+      "edit": "Critérios editados com sucesso",
+      "error": "Critérios removidos com sucesso",
+      "errorError": "O critério não pôde ser excluído",
+      "editError": "O critério não pôde ser editado",
+      "saveError": "O critério não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de critérios"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Critérios agrícolas",
+      "name": "Nome",
+      "action": "Ações",
+      "group": "Grupo",
+      "mod": "Modificado",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "select": "Critérios de agrupamento"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja eliminar este critério",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Soil": "Solo",
+      "Plant": "Planta",
+      "Weather": "Clima",
+      "Texture": "Textura",
+      "Water": "Água",
+      "Fertilizer": "Fertilizante"
+    }
+  }
+}

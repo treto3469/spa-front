@@ -1,0 +1,48 @@
+{
+  "plantAnalysis": {
+    "notification": {
+      "save": "Análisis adicionado(a) satisfactoriamente",
+      "edit": "Análisis editado(a) satisfactoriamente",
+      "error": "Análisis eliminado(a) satisfactoriamente",
+      "errorError": "El Análisis no pudo ser eliminado(a)",
+      "editError": "El Análisis no pudo ser editado(a)",
+      "saveError": "El Análisis no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de análisis",
+      "attachment": "Anexo  eliminado(a) satisfactoriamente",
+      "errorAttachment": "El Anexo no pudo ser eliminado(a)"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Análisis de las Plantas",
+      "name": "Nombre",
+      "comments": "Comentario",
+      "resultDateTime": "Resultado",
+      "action": "Acciones",
+      "value": "Valor",
+      "min": "Mínimo Permisible",
+      "max": "Máximo Permisible",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar",
+      "newCriteria": "Nuevo Criterio"
+    },
+    "fields": {
+      "name": "Nombre",
+      "comments": "Comentario",
+      "hint": "Anotacion sobre el análisis",
+      "laboratoryTestingDateTime": "Entrega al laboratorio",
+      "resultDateTime": "Resultados",
+      "collectionDateTime": "Fecha de recolección",
+      "attachment": "Anexo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) análisis",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "monitoring": {
+    "text": {
+      "search": "Pesquisar",
+      "general": "Geral",
+      "filterTask": "Filtrar por Tarefa",
+      "cropCycle": "Ciclo Seleccionado"
+    }
+  }
+}

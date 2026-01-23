@@ -1,0 +1,54 @@
+{
+  "itemPrice": {
+    "notification": {
+      "save": "Preço adicionado com sucesso",
+      "edit": "Preço editado com sucesso",
+      "error": "Preço removido com sucesso",
+      "errorError": "O preço não pôde ser excluído",
+      "editError": "O preço não pôde ser editado",
+      "saveError": "O preço não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de preços",
+      "validFromError": "A data de início já está dentro de um intervalo selecionado anteriormente",
+      "validUptoError": "A data final já está dentro de um intervalo selecionado anteriormente"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Preços do produto",
+      "name": "Nome do produto",
+      "action": "Ações",
+      "currency": "Moedas",
+      "notes": "Notes",
+      "validFrom": "Data válida",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "notes": "Notes",
+      "reference": "Preço de referência",
+      "validFrom": "Válido de",
+      "validUpto": "Válido até",
+      "minimumQty": "Quantidade mínima",
+      "rate": "Price",
+      "currency": "Moedas",
+      "item": "Produto",
+      "comments": "Comentário",
+      "priceType": "Preço de",
+      "hint": "Anotação no preço"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse preço",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "buying": "Compra",
+      "selling": "Venda"
+    }
+  }
+}

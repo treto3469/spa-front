@@ -1,0 +1,40 @@
+{
+  "phenotypes": {
+    "notification": {
+      "save": "Phenotypes added successfully",
+      "edit": "Successfully edited phenotypes",
+      "error": "Phenotypes removed successfully",
+      "errorError": "The criterion could not be deleted",
+      "editError": "The criterion could not be edited",
+      "saveError": "The criterion could not be saved",
+      "listError": "Error loading phenotypes list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Phenotypes States",
+      "name": "Name",
+      "action": "Actions",
+      "group": "Group Crops",
+      "mod": "Modified",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "select": "Crops",
+      "days": "Days",
+      "varietyList": "Variety",
+      "lastOrder": "Last Stage"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to eliminate this phenotypes",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

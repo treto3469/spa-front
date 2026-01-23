@@ -1,0 +1,45 @@
+{
+  "plague": {
+    "notification": {
+      "save": "Praga adicionada com sucesso",
+      "edit": "Praga editada com sucesso",
+      "error": "Pragas removidas com sucesso",
+      "errorError": "A Praga não pôde ser eliminada",
+      "editError": "A Praga não pôde ser editada",
+      "saveError": "A Praga não pôde ser salva",
+      "listError": "Erro ao carregar a lista de pragas"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Pragas",
+      "name": "Nome",
+      "scientificName": "Nome científico",
+      "commonName": "Nome comum",
+      "comments": "Comentário",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "scientificName": "Nome científico",
+      "commonName": "Nome comum",
+      "comments": "Comentário",
+      "hint": "Anotação sobre a praga",
+      "controlDescription": "Descrição do controle",
+      "description": "Descrição",
+      "image": "Imagem geral da praga",
+      "write-something": "Escreva algo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja eliminar essa praga",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

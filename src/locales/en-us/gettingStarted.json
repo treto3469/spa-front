@@ -1,0 +1,45 @@
+{
+  "gettingStarted": {
+    "notification": {
+      "globalError": "Error loading global configuration",
+      "step1": "Language set",
+      "step1Error": "Error setting language",
+      "step2": "Comañia configured",
+      "step2Error": "Error configuring comañia",
+      "step3": "Units configured",
+      "step3Error": "Error configuring units",
+      "step4": "Getting the maps",
+      "step41": "Saving the maps",
+      "step42": "Maps configured successfully",
+      "step43": "System configured successfully",
+      "step42Error": "Error saving maps",
+      "check": "Valid credentials",
+      "loginError": "Credential error, invalid username or password",
+      "units": "Loading unit list",
+      "unitError": "Error loading units"
+    },
+    "table": {
+      "language": "Language",
+      "company": "Company",
+      "land": "Land",
+      "checkLogin": "Authenticate",
+      "continue": "Continue",
+      "finish": "Finish",
+      "configLoad": "Loading configurations please wait ..."
+    },
+    "fields": {
+      "name": "Name",
+      "language": "Language",
+      "sgpaConnected": "Connection with SGPA",
+      "units": "Units",
+      "default": "Default unit",
+      "nameUnit": "Farm Name",
+      "unitCode": "Code Unit"
+    },
+    "select": {
+      "portuguese": "Portuguese",
+      "english": "English",
+      "spanish": "Spanish"
+    }
+  }
+}

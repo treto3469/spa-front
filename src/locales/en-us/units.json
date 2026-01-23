@@ -1,0 +1,44 @@
+{
+  "units": {
+    "notification": {
+      "save": "Unit added successfully",
+      "edit": "Unit edited successfully",
+      "error": "Unit deleted successfully",
+      "errorError": "The unit could not be deleted",
+      "editError": "The unit could not be edited",
+      "saveError": "The unit could not be saved",
+      "listError": "Error loading units list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Unit",
+      "action": "Action",
+      "name": "Name",
+      "code": "Code",
+      "measurementUnitGroup": "Group",
+      "baseMeasurementUnit": "Base Unit",
+      "factor": "Factor",
+      "isInteger": "is Integer",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "code": "Code",
+      "measurementUnitGroup": "Group",
+      "baseMeasurementUnit": "Base Unit",
+      "factor": "Factor",
+      "isInteger": "is Integer"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that unit?",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

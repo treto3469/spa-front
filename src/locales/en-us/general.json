@@ -1,0 +1,29 @@
+{
+  "general": {
+    "rules": {
+      "required": "The field is required",
+      "length": "The maximum number of characters allowed is {limit}",
+      "multiSelectRule": "You must select at least one",
+      "numberInteger": "Must be a integer number",
+      "numberFraction": "The number is not valid",
+      "numberIntegerThanZero": "Must be a integer number and greater than zero",
+      "repetedOne": "The field with {attrib} '{val}' already exist",
+      "repetedTwo": "The field with {attrib} '{val}' or {attrib1} '{val1}' already exist",
+      "lengthMin": "The minimum number of characters allowed is {limit}",
+      "passMisMatch": "Passwords do not match"
+    },
+    "select": {
+      "planningCycle": "Planned",
+      "withoutUse": "Without planning",
+      "inProduction": "In production"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "text": {
+      "logout": "Logout",
+      "legend": "Legend",
+      "selectAll": "Select All"
+    }
+  }
+}

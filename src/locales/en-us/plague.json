@@ -1,0 +1,45 @@
+{
+  "plague": {
+    "notification": {
+      "save": "Plague successfully added",
+      "edit": "Plague edited successfully",
+      "error": "Pest successfully removed",
+      "errorError": "The Plague could not be eliminated",
+      "editError": "The Plague could not be edited",
+      "saveError": "The Plague could not be saved",
+      "listError": "Error loading Plague list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Plague",
+      "name": "Name",
+      "scientificName": "Scientific name",
+      "commonName": "Common name",
+      "comments": "Comment",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "scientificName": "Scientific name",
+      "commonName": "Common name",
+      "comments": "Comment",
+      "hint": "Annotation on the plague",
+      "controlDescription": "Control description",
+      "description": "Description",
+      "image": "General image of the plague",
+      "write-something": "Write something"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to eliminate that Pest",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

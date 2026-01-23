@@ -1,0 +1,29 @@
+{
+  "reportDashBoard": {
+    "statusTaskTitle": "State Task",
+    "statusTask": "State",
+    "cropCycles": "Task",
+    "lineCostTitle": "Cost by Task",
+    "costTask": "Task",
+    "areaTaskTitle": "Area Worked",
+    "areaTask": "Area (ha)",
+    "costCurrency": "Currency ({coin})",
+    "timeTaskStatus": {
+      "InTime": "In Time",
+      "Warning": "Warning",
+      "Delayed": "Delayed"
+    },
+    "reports": {
+      "title": "Generate Reports",
+      "generate": "Generate",
+      "dates": "Dates Range",
+      "supplies": "Supplies",
+      "phenologicalEvolution": "Phenological Evolution",
+      "planedActivityGeneral": "Planed Activity General",
+      "planedActivityDetail": "Planed Activity Detail",
+      "varieties": "Crop cycle varieties distribution",
+      "planedActivityRangeTime": "Planed Activity in time range",
+      "planedActivityCross": "Execute task by Phenological state and location"
+    }
+  }
+}

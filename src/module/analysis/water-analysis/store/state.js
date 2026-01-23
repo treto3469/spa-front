@@ -1,0 +1,53 @@
+export default {
+    waterList: [],
+    showTable: false,
+    editOrAdd: false,
+    addButton: false,
+    itemSelected: {
+        id: '',
+        name: '',
+        origin: '',
+        comments: '',
+        container: '',
+        appearance: '',
+        typeOfSample: '',
+        resultDateTime: '',
+        personResponsible: '',
+        collectionDateTime: '',
+        storageTemperature: '',
+        collectionTemperature: '',
+        laboratoryTestingDateTime: '',
+        file: null,
+        attachment: null,
+        attachmentType: null,
+        location: {},
+        waterAnalysisCriteriaList: []
+    },
+    defaultItem: {
+        id: '',
+        name: '',
+        origin: '',
+        comments: '',
+        container: '',
+        appearance: '',
+        typeOfSample: '',
+        resultDateTime: '',
+        personResponsible: '',
+        collectionDateTime: '',
+        storageTemperature: '',
+        collectionTemperature: '',
+        laboratoryTestingDateTime: '',
+        file: null,
+        attachment: null,
+        attachmentType: null,
+        location: {},
+        waterAnalysisCriteriaList: []
+    },
+    agricultureCriteria: {
+        id: '',
+        value: '',
+        minimumPermissibleValue: '',
+        maximumPermissibleValue: '',
+        agricultureAnalysisCriteria: {id: '', name: '', criteriaTypeList: []}
+    }
+}

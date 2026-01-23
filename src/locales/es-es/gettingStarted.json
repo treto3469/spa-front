@@ -1,0 +1,45 @@
+{
+  "gettingStarted": {
+    "notification": {
+      "globalError": "Error cargando la configuración global",
+      "step1": "Idioma configurado",
+      "step1Error": "Error configurando idioma",
+      "step2": "Comañia configurada",
+      "step2Error": "Error configurando comañia",
+      "step3": "Unidades configuradas",
+      "step3Error": "Error configurando unidades",
+      "step4": "Obteniendo los mapas",
+      "step41": "Salvando los mapas",
+      "step42": "Mapas configurados satisfactoriamente",
+      "step43": "Sistema configurado satisfactoriamente",
+      "step42Error": "Error salvando los mapas",
+      "check": "Credenciales validas",
+      "loginError": "Error de credenciales, Usuario o contraseña invalido",
+      "units": "Cargando lista de unidades",
+      "unitError": "Error cargando las unidades"
+    },
+    "table": {
+      "language": "Idioma",
+      "company": "Compañia",
+      "land": "Campos",
+      "checkLogin": "Autenticar",
+      "continue": "Continuar",
+      "finish": "Finalizar",
+      "configLoad": "Cargando configuraciones por favor espere..."
+    },
+    "fields": {
+      "name": "Nombre",
+      "language": "Idioma",
+      "sgpaConnected": "Conexion con SGPA",
+      "units": "Unidades",
+      "default": "Unidad por defecto",
+      "nameUnit": "Nombre de la Granja",
+      "unitCode": "Codigo de la Granja"
+    },
+    "select": {
+      "portuguese": "Portugués",
+      "english": "Ingles",
+      "spanish": "Español"
+    }
+  }
+}

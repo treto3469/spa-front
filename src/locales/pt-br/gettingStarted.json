@@ -1,0 +1,45 @@
+{
+  "gettingStarted": {
+    "notification": {
+      "globalError": "Erro ao carregar a configuração global",
+      "step1": "Conjunto de idiomas",
+      "step1Error": "Erro ao definir o idioma",
+      "step2": "Comañia configurado",
+      "step2Error": "Erro ao configurar comañia",
+      "step3": "Unidades configuradas",
+      "step3Error": "Erro ao configurar unidades",
+      "step4": "Obtendo os mapas",
+      "step41": "Salvando os mapas",
+      "step42": "Mapas configurados com sucesso",
+      "step43": "Sistema configurado com sucesso",
+      "step42Error": "Erro ao salvar mapas",
+      "check": "Credenciais válidas",
+      "loginError": "Erro de credencial, nome de usuário ou senha inválidos",
+      "units": "Carregando lista de unidades",
+      "unitError": "Erro ao carregar unidades"
+    },
+    "table": {
+      "language": "Idioma",
+      "company": "Companhia",
+      "land": "Terra",
+      "checkLogin": "Conecte-se",
+      "continue": "Continuar",
+      "finish": "Terminar",
+      "configLoad": "Carregando configurações, aguarde ..."
+    },
+    "fields": {
+      "name": "Nome",
+      "language": "Idioma",
+      "sgpaConnected": "Conexão com SGPA",
+      "units": "Unidade",
+      "default": "Unidade padrão",
+      "nameUnit": "Nome da Fazenda",
+      "unitCode": "Unidade de código"
+    },
+    "select": {
+      "portuguese": "Português",
+      "english": "Inglês",
+      "spanish": "Espanhol"
+    }
+  }
+}

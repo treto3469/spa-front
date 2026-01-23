@@ -1,0 +1,66 @@
+{
+  "soilTexture": {
+    "notification": {
+      "save": "Analysis successfully added",
+      "edit": "Analysis edited successfully",
+      "error": "Analysis successfully removed",
+      "errorError": "The Analysis could not be deleted",
+      "editError": "The Analysis could not be edited",
+      "saveError": "The Analysis could not be saved",
+      "listError": "Error loading the analysis list",
+      "attachment": "Attachment successfully removed",
+      "errorAttachment": "The Attachment could not be deleted"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Soil Texture",
+      "name": "Name",
+      "comments": "Comment",
+      "resultDateTime": "Result",
+      "action": "Actions",
+      "value": "Value",
+      "min": "Minimum Allowable",
+      "max": "Maximum Allowable",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search",
+      "newCriteria": "New Criteria"
+    },
+    "fields": {
+      "name": "Name",
+      "comments": "Comment",
+      "soilType": "Type of soil",
+      "siltComposition": "Slime composition",
+      "clayComposition": "Clay composition",
+      "sandComposition": "Sand composition",
+      "hint": "Annotation about the analysis",
+      "laboratoryTestingDateTime": "Deliver to the laboratory",
+      "resultDateTime": "Results",
+      "collectionDateTime": "Collection date",
+      "attachment": "Attachment"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete this analysis",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "clay": "Clay",
+      "silty_clay": "Silty Clay",
+      "sandy_clay": "Sandy Clay",
+      "clay_loam": "Clay Loam",
+      "silty_clay_loam": "Silty Clay Loam",
+      "sandy_clay_loam": "Sandy Clay Loam",
+      "loam": "Loam",
+      "silt_loam": "Silt Loam",
+      "sandy_loam": "Sandy Loam",
+      "loamy_sand": "Loam Sand",
+      "silt": "Silt",
+      "sand": "Sand"
+    }
+  }
+}

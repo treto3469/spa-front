@@ -1,0 +1,44 @@
+{
+  "projectsBill": {
+    "notification": {
+      "save": "Materials added successfully",
+      "edit": "Materials edited successfully",
+      "error": "Materials deleted successfully",
+      "errorError": "The materials could not be deleted",
+      "editError": "The materials could not be edited",
+      "saveError": "The materials could not be saved",
+      "listError": "Error loading materials list",
+      "deleteErrorUse": "Error cannot delete this material because is used in appointment"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Materials",
+      "titleEquipment": "Equipment",
+      "titleMProduced": "Production",
+      "titleMRequired": "Supplies",
+      "action": "Actions",
+      "item": "Item",
+      "planRate": "Rate",
+      "planAmount": "Quantity",
+      "planQuantity": "Dose",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "item": "Item",
+      "planRate": "Rate",
+      "planAmount": "Quantity",
+      "planQuantity": "Dose"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that material?",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

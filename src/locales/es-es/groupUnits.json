@@ -1,0 +1,31 @@
+{
+  "groupUnits": {
+    "notification": {
+      "groupUnitSaved": "Grupo de unidad de medida adicionado(a) satisfactoriamente",
+      "groupUnitDeleted": "Grupo de unidad de medida eliminado(a) satisfactoriamente",
+      "groupUnitError": "Error al guardar el grupo de unidad de medida!",
+      "groupUnitRemoveError": "Error al eliminar el grupo de unidad de medida"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Grupo",
+      "name": "Nombre",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Este grupo puede contener unidades de medida asignadas que serán eliminadas también, está seguro de eliminarlo?",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

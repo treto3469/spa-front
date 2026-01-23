@@ -1,0 +1,42 @@
+{
+  "address": {
+    "notification": {
+      "save": "Dirección adicionado(a) satisfactoriamente",
+      "edit": "Dirección editado(a) satisfactoriamente",
+      "error": "Dirección eliminado(a) satisfactoriamente",
+      "errorError": "El dirección no pudo ser eliminado(a)",
+      "editError": "El dirección no pudo ser editado(a)",
+      "saveError": "El dirección no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de dirección"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Direcciones",
+      "name": "Nombre",
+      "action": "Acciones",
+      "address1": "Dirreción",
+      "mod": "Modificado",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "address1": "Direccón 1",
+      "address2": "Direccón 2",
+      "city": "Ciudad",
+      "country": "País",
+      "state": "Estado",
+      "zipCode": "Código Postal"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) dirección",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

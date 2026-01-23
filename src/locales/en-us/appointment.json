@@ -1,0 +1,59 @@
+{
+  "appointment": {
+    "notification": {
+      "save": "Appointment added successfully",
+      "edit": "Appointment edited successfully",
+      "error": "Appointment deleted successfully",
+      "errorError": "The appointment could not be deleted",
+      "editError": "The appointment could not be edited",
+      "saveError": "The appointment could not be saved",
+      "listError": "Error loading appointment list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Appointment",
+      "titleEquipment": "Equipment",
+      "titleMProduced": "Production",
+      "titleMRequired": "Supplies",
+      "action": "Actions",
+      "item": "Item",
+      "rate": "Rate",
+      "amount": "Quantity",
+      "quantity": "Dose",
+      "area": "Area",
+      "duration": "Duration",
+      "workerCost": "Worker Cost",
+      "workerCount": "Worker Count",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "item": "Item",
+      "rate": "Rate",
+      "amount": "Quantity",
+      "quantity": "Dose",
+      "area": "Area",
+      "duration": "Duration",
+      "workerCost": "Worker Cost",
+      "workerCount": "Worker Count",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "locationList": "Location List",
+      "itemBill": "Supplies pre Selected",
+      "itemDiff": "Others"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that appointment?",
+      "message1": "Are you sure you want to delete that {type}?",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

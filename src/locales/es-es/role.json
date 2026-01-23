@@ -1,0 +1,49 @@
+{
+  "role": {
+    "notification": {
+      "save": "Rol adicionado(a) satisfactoriamente",
+      "edit": "Rol editado(a) satisfactoriamente",
+      "error": "Rol eliminado(a) satisfactoriamente",
+      "errorError": "El rol no pudo ser eliminado(a)",
+      "editError": "El rol no pudo ser editado(a)",
+      "saveError": "El rol no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de rol"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Rol",
+      "name": "Nombre",
+      "write": "Escritura",
+      "read": "Lectura",
+      "action": "Acciones",
+      "mod": "Modificado",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) rol",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Enterprise": "Empresa",
+      "Agriculture": "Agricultura",
+      "Analysis": "Análisis",
+      "Asset": "Activo",
+      "Configuration": "Configuración",
+      "Inventory": "Inventario",
+      "Location": "Ubicación",
+      "Nomenclature": "Nomenclatura",
+      "Project": "Planificación",
+      "Security": "Seguridad"
+    }
+  }
+}

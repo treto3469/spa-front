@@ -1,0 +1,56 @@
+{
+  "cropsActivity": {
+    "notification": {
+      "save": "Atividades adicionado com sucesso",
+      "edit": "Atividades editado com sucesso",
+      "error": "Atividades excluído com sucesso",
+      "errorError": "O atividades não pôde ser excluído",
+      "editError": "O atividades não pôde ser editado",
+      "saveError": "O atividades não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de atividades",
+      "dayError": "O último dia deve ser maior que o inicial.",
+      "dayMaxError": "As atividades não podem ter mais de {dayMax} dias."
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Atividades",
+      "action": "Ações",
+      "name": "Nome",
+      "crop": "Colheita",
+      "priority": "Prioridade",
+      "startDay": "Dia de início",
+      "endDay": "Dia final",
+      "holidaysManagement": "Gerenciamento de feriados",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "priority": "Prioridade",
+      "startDay": "Dia de início",
+      "endDay": "Dia final",
+      "crop": "Colheita",
+      "fieldTask": "Tarefa do Campo",
+      "holidaysManagement": "Gerenciamento de feriados"
+    },
+    "select": {
+      "Low": "Baixo",
+      "Medium": "Médio",
+      "High": "Alto",
+      "Urgent": "Urgente",
+      "Ignore_holidays": "Gerenciamento de feriados",
+      "Previous_business_day": "Dia útil anterior",
+      "Next_business_day": "Próximo dia útil"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esta atividade?",
+      "cancelar": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

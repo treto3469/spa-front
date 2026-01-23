@@ -1,0 +1,48 @@
+{
+  "plantAnalysis": {
+    "notification": {
+      "save": "Análise adicionada com sucesso",
+      "edit": "Análise editada com sucesso",
+      "error": "Análise removida com sucesso",
+      "errorError": "Não foi possível excluir a análise",
+      "editError": "Não foi possível editar a análise",
+      "saveError": "Não foi possível salvar a análise",
+      "listError": "Erro ao carregar a lista de análise",
+      "attachment": "Anexo removida com sucesso",
+      "errorAttachment": "Não foi possível excluir a anexo"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Análise de plantas",
+      "name": "Nome",
+      "comments": "Comentário",
+      "resultDateTime": "Resultado",
+      "action": "Ações",
+      "value": "Value",
+      "min": "Mínimo permitido",
+      "max": "Máximo permitido",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar",
+      "newCriteria": "Novos critérios"
+    },
+    "fields": {
+      "name": "Nome",
+      "comments": "Comentário",
+      "hint": "Anotação sobre a análise",
+      "laboratoryTestingDateTime": "Entregar no laboratório",
+      "resultDateTime": "Resultados",
+      "collectionDateTime": "Data da coleção",
+      "attachment": "Anexo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esta análise",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

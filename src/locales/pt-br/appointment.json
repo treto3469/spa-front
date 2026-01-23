@@ -1,0 +1,59 @@
+{
+  "appointment": {
+    "notification": {
+      "save": "Ordem adicionado com sucesso",
+      "edit": "Ordem editado com sucesso",
+      "error": "Ordem excluído com sucesso",
+      "errorError": "O ordem não pôde ser excluído",
+      "editError": "O ordem não pôde ser editado",
+      "saveError": "O ordem não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de ordem"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Apontamiento",
+      "titleEquipment": "Equipamento",
+      "titleMProduced": "Produção",
+      "titleMRequired": "Insumos",
+      "action": "Ações",
+      "item": "Item",
+      "rate": "Custo",
+      "amount": "Quantidade",
+      "quantity": "Dose",
+      "area": "Área",
+      "duration": "Duração",
+      "workerCost": "Custo do Trabalhador",
+      "workerCount": "Contagem de Trabalhadores",
+      "startDate": "Data de início",
+      "endDate": "Data de término",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "item": "Item",
+      "rate": "Custo",
+      "amount": "Quantidade",
+      "quantity": "Dose",
+      "area": "Área",
+      "duration": "Duração",
+      "workerCost": "Custo do Trabalhador",
+      "workerCount": "Contagem de Trabalhadores",
+      "startDate": "Data de início",
+      "endDate": "Data de término",
+      "locationList": "Lista de locais",
+      "itemBill": "Insumos pré-selecionados",
+      "itemDiff": "Outros"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse ordem?",
+      "message1": "Tem certeza de que deseja excluir esse {type}?",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

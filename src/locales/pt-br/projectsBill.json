@@ -1,0 +1,44 @@
+{
+  "projectsBill": {
+    "notification": {
+      "save": "Materiales adicionado com sucesso",
+      "edit": "Materiales editado com sucesso",
+      "error": "Materiales excluído com sucesso",
+      "errorError": "O materiales não pôde ser excluído",
+      "editError": "O materiales não pôde ser editado",
+      "saveError": "O materiales não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de materiales",
+      "deleteErrorUse": "Erro não pode excluir este material porque é usado em um compromisso"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Materiales",
+      "titleEquipment": "Equipamento",
+      "titleMProduced": "Produção",
+      "titleMRequired": "Insumos",
+      "action": "Ações",
+      "item": "Item",
+      "planRate": "Custo",
+      "planAmount": "Quantidade",
+      "planQuantity": "Dose",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "item": "Item",
+      "planRate": "Custo",
+      "planAmount": "Quantidade",
+      "planQuantity": "Dose"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse materiales?",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

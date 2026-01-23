@@ -1,0 +1,56 @@
+{
+  "user": {
+    "notification": {
+      "save": "User adicionado(a) satisfactoriamente",
+      "edit": "User editado(a) satisfactoriamente",
+      "error": "User eliminado(a) satisfactoriamente",
+      "errorError": "El user no pudo ser eliminado(a)",
+      "editError": "El user no pudo ser editado(a)",
+      "saveError": "El user no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de user"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Usuarios",
+      "firstName": "Nombre",
+      "email": "Correo",
+      "mobileNo": "Celular",
+      "isSgpaUser": "Usuario SGPA",
+      "enabled": "Activo",
+      "action": "Acciones",
+      "mod": "Modificado",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "firstName": "Primer Nombre",
+      "email": "Correo",
+      "mobileNo": "Celular",
+      "isSgpaUser": "Usuario SGPA",
+      "enabled": "Activo",
+      "username": "Usuario",
+      "birthDate": "Fecha de Nacimiento",
+      "middleName": "Segundo Nombre",
+      "lastName": "Apellidos",
+      "language": "Lenguage",
+      "phone": "Telefono",
+      "roles": "Roles",
+      "password": "Contraseña"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) user",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "portuguese": "Portugués",
+      "english": "Ingles",
+      "spanish": "Español"
+    }
+  }
+}

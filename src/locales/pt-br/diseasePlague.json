@@ -1,0 +1,31 @@
+{
+  "diseasePlague": {
+    "notification": {
+      "addReport": "Relatório adicionada com sucesso",
+      "reportError": "Erro ao adicionar a relatório ao ciclo de cultivo",
+      "repeatedError": "Essa doença ou praga já está no ciclo selecionado"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "vegetableHealth": "Saúde Vegetal",
+      "name": "Nome",
+      "scientificName": "Nome científico ou agente causador",
+      "causes": "Causas",
+      "cycle": "Disease cycle type",
+      "type": "Type",
+      "all": "Todos",
+      "disease": "doenças",
+      "plague": "pragas",
+      "report": "Aparência do relatório",
+      "date": "A Data",
+      "close": "É controlado"
+    },
+    "fields": {
+      "search": "Pesquisa"
+    },
+    "dialog": {
+      "cancel": "Cancelar",
+      "save": "Salvar"
+    }
+  }
+}

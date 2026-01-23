@@ -1,0 +1,27 @@
+{
+  "notify": {
+    "text": {
+      "taskStatus": "Estado",
+      "timeTaskStatus": "Tiempo",
+      "priority": "Prioridad",
+      "clearAll": "Eliminar todas"
+    },
+    "taskStatus": {
+      "Open": "Abierta",
+      "Working": "Trabajando",
+      "Closed": "Cerrada",
+      "Canceled": "Candelado"
+    },
+    "timeTaskStatus": {
+      "InTime": "En tiempo",
+      "Warning": "Advertencia",
+      "Delayed": "Retrasado"
+    },
+    "priority": {
+      "Low": "Bajo",
+      "Medium": "Medio",
+      "High": "Alto",
+      "Urgent": "Urgente"
+    }
+  }
+}

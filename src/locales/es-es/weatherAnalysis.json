@@ -1,0 +1,44 @@
+{
+  "weatherAnalysis": {
+    "notification": {
+      "save": "Análisis adicionado(a) satisfactoriamente",
+      "edit": "Análisis editado(a) satisfactoriamente",
+      "error": "Análisis eliminado(a) satisfactoriamente",
+      "errorError": "El Análisis no pudo ser eliminado(a)",
+      "editError": "El Análisis no pudo ser editado(a)",
+      "saveError": "El Análisis no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de análisis"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Análisis del Clima",
+      "name": "Nombre",
+      "comments": "Comentario",
+      "analysisDate": "Fecha de análisis",
+      "action": "Acciones",
+      "value": "Valor",
+      "min": "Mínimo Permisible",
+      "max": "Máximo Permisible",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar",
+      "newCriteria": "Nuevo Criterio"
+    },
+    "fields": {
+      "name": "Nombre",
+      "comments": "Comentario",
+      "hint": "Anotacion sobre el análisis",
+      "analysisDate": "Fecha de análisis",
+      "location": "Ubicación"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) análisis",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

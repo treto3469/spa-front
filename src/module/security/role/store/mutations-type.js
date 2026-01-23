@@ -1,0 +1,8 @@
+export const SET_AUTHORITY_LIST = 'SET_AUTHORITY_LIST';
+export const SET_ROLE_LIST = 'SET_ROLE_LIST';
+export const ADD_ROLE_LIST = 'ADD_ROLE_LIST';
+export const EDIT_ROLE_ITEM = 'EDIT_ROLE_ITEM';
+export const DELETE_ROLE_ITEM = 'DELETE_ROLE_ITEM';
+export const SET_EDIT_OR_ADD = 'SET_EDIT_OR_ADD';
+export const SET_ITEM_SELECTED = 'SET_ITEM_SELECTED';
+export const RESET = 'RESET';

@@ -1,0 +1,29 @@
+{
+  "weather": {
+    "humidity": "Humedad",
+    "dew": "Punto de Rocio",
+    "temperature": "Temperatura (°C)",
+    "wind": "Viento",
+    "windSpeed": "Velocidad del viento",
+    "windDirection": "Dirección del viento",
+    "tempByHour": "Temperatura por horas",
+    "windByHour": "Velocidad del viento por horas",
+    "winds": {
+      "n": "Norte",
+      "nne": "Norte - Norte Este",
+      "ne": "Norte Este",
+      "ene": "Este - Norte Este",
+      "e": "Este",
+      "ese": "Este - Sur Este",
+      "se": "Sur Este",
+      "sse": "Sur - Sur Este",
+      "s": "Sur",
+      "sw": "Sur Oeste",
+      "wsw": "Oeste - Sur Oeste",
+      "w": "Oeste",
+      "wnw": "Oeste - Norte Oeste",
+      "nw": "Norte Oeste",
+      "nnw": "Norte - Norte Oeste"
+    }
+  }
+}

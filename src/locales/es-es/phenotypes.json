@@ -1,0 +1,40 @@
+{
+  "phenotypes": {
+    "notification": {
+      "save": "Fenotipos adicionado(a) satisfactoriamente",
+      "edit": "Fenotipos editado(a) satisfactoriamente",
+      "error": "Fenotipos eliminado(a) satisfactoriamente",
+      "errorError": "El fenotipos no pudo ser eliminado(a)",
+      "editError": "El fenotipos no pudo ser editado(a)",
+      "saveError": "El fenotipos no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de fenotipos"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Fenotipos",
+      "name": "Nombre",
+      "action": "Acciones",
+      "group": "Grupo Cultivos",
+      "mod": "Modificado",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "select": "Cultivos",
+      "days": "Dias",
+      "varietyList": "Variedad",
+      "lastOrder": "Último Estado"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) fenotipos",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

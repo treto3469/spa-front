@@ -1,0 +1,89 @@
+{
+  "stockMovement": {
+    "notification": {
+      "save": "Movimiento adicionado(a) satisfactoriamente",
+      "edit": "Movimiento editado(a) satisfactoriamente",
+      "error": "Movimiento eliminado(a) satisfactoriamente",
+      "errorError": "El movimiento no pudo ser eliminado(a)",
+      "editError": "El movimiento no pudo ser editado(a)",
+      "saveError": "El movimiento no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de movimiento",
+      "errorErrorRepeat": "Ese número de serie o lote ya existe"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Movimiento Almacen",
+      "name": "Nombre",
+      "postingDate": "Fecha",
+      "purposeType": "Proposito",
+      "remarks": "Observaciones",
+      "type": "Tipo ",
+      "count": "Cantidad",
+      "item": "Producto",
+      "sourceWarehouse": "Almacen de origen",
+      "targetWarehouse": "Almacen de destino",
+      "batch": "Lote",
+      "barCode": "Código de Barras",
+      "serialNo": "Número de Serie",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "newDetail": "Detalle",
+      "newCode": "Código",
+      "valuationRate": "Costo por unidad",
+      "stockMeasurementUnit": "Unidad de Medida",
+      "warehouse": "Almacen",
+      "stockValue": "Costo Total",
+      "currentCount": "Cantidad total",
+      "titleInventory": "Inventario",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "postingDate": "Fecha",
+      "purposeType": "Proposito",
+      "remarks": "Observaciones",
+      "maintenance": "Mantenimiento",
+      "projectTask": "Tarea",
+      "valuationRate": "Costo",
+      "count": "Cantidad",
+      "item": "Producto",
+      "stockMeasurementUnit": "Unidad de Medida",
+      "sourceWarehouse": "Almacen de origen",
+      "targetWarehouse": "Almacen de destino",
+      "batch": "Lote",
+      "barCode": "Código de Barras",
+      "serialNo": "Número de Serie",
+      "actionWarehouse": "Accion"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) movimiento",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Material_issue": "Emisión de material",
+      "Material_receipt": "Recepción de material",
+      "Material_transfer": "Transferencia de material",
+      "Material_transfer_manufacture": "Fabricación de transferencia de material",
+      "Material_consumption_manufacture": "Fabricación de consumo de material",
+      "Manufacture": "Fabricación",
+      "Repack": "Reempaque",
+      "Subcontract": "Subcontrato",
+      "in": "Entrada",
+      "out": "Salida",
+      "transfer": "Transferencia",
+      "Company": "Empresa",
+      "Supplier": "Proveedor",
+      "Customer": "Cliente"
+    },
+    "text": {
+      "of": "del",
+      "to": "al"
+    }
+  }
+}

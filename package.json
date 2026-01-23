@@ -1,0 +1,118 @@
+{
+  "name": "spa-front",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "test:unit": "vue-cli-service test:unit",
+    "test:e2e": "vue-cli-service test:e2e",
+    "lint": "vue-cli-service lint",
+    "dev": "vue-cli-service serve --mode development --port 8887",
+    "i18n:report": "vue-cli-service i18n:report --src './src/**/*.?(js|vue)' --locales './src/locales/**/*.json'",
+    "local": "vue-cli-service serve --mode local --port 8887",
+    "prod": "vue-cli-service serve --mode production --port 8887",
+    "start": "npm run serve -- --port 8887"
+  },
+  "dependencies": {
+    "@mapbox/mapbox-gl-draw": "^1.2.0",
+    "@mapbox/mapbox-gl-draw-static-mode": "^1.0.1",
+    "@mapbox/mapbox-gl-geocoder": "^4.7.0",
+    "@tmcw/togeojson": "^4.2.0",
+    "@turf/turf": "^5.1.6",
+    "file-saver": "^2.0.5",
+    "gantt-elastic": "^1.0.12",
+    "geojson-to-kml": "0.0.1",
+    "highcharts": "^8.2.2",
+    "highcharts-vue": "^1.3.5",
+    "jszip": "^3.5.0",
+    "lodash": "^4.17.20",
+    "mapbox-gl": "^2.0.0",
+    "moment": "^2.29.1",
+    "powerbi-client": "^2.15.1",
+    "sockjs-client": "^1.5.0",
+    "stompjs": "^2.3.3",
+    "tiptap-vuetify": "^2.24.0",
+    "tokml-es": "^0.5.3",
+    "v-mask": "^2.2.3",
+    "vue": "^2.6.12",
+    "vue-class-component": "^7.2.6",
+    "vue-currency-input": "^1.22.4",
+    "vue-fragment": "^1.5.1",
+    "vue-i18n": "^8.22.2",
+    "vue-property-decorator": "^9.1.2",
+    "vue-router": "^3.4.9",
+    "vuetify": "2.3.21",
+    "vuex": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^23.1.4",
+    "@types/webpack": "^4.41.22",
+    "@vue/cli-plugin-typescript": "~4.4.5",
+    "@vue/cli-plugin-unit-jest": "~4.4.5",
+    "@vue/cli-service": "~4.4.5",
+    "@vue/test-utils": "1.0.0-beta.29",
+    "axios": "^0.21.0",
+    "eslint": "^7.9.0",
+    "eslint-plugin-vue": "^6.2.2",
+    "sass": "^1.26.10",
+    "sass-loader": "^8.0.2",
+    "ts-jest": "^23.0.0",
+    "typescript": "^3.9.7",
+    "vue-cli-plugin-axios": "0.0.4",
+    "vue-cli-plugin-i18n": "^1.0.1",
+    "vue-cli-plugin-vuetify": "~2.0.7",
+    "vue-template-compiler": "^2.6.12",
+    "vuetify-loader": "^1.6.0"
+  },
+  "postcss": {
+    "plugins": {
+      "autoprefixer": {}
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "Chrome >= 45",
+    "Firefox >= 38",
+    "Edge >= 12",
+    "Explorer >= 10",
+    "iOS >= 9",
+    "Safari >= 9",
+    "Android >= 4.4",
+    "Opera >= 30"
+  ],
+  "jest": {
+    "moduleFileExtensions": [
+      "js",
+      "jsx",
+      "json",
+      "vue",
+      "ts",
+      "tsx"
+    ],
+    "transform": {
+      "^.+\\.vue$": "vue-jest",
+      ".+\\.(css|styl|less|sass|scss|svg|png|jpg|ttf|woff|woff2)$": "jest-transform-stub",
+      "^.+\\.tsx?$": "ts-jest"
+    },
+    "transformIgnorePatterns": [
+      "/node_modules/"
+    ],
+    "moduleNameMapper": {
+      "^@/(.*)$": "<rootDir>/src/$1"
+    },
+    "snapshotSerializers": [
+      "jest-serializer-vue"
+    ],
+    "testMatch": [
+      "**/tests/unit/**/*.spec.(js|jsx|ts|tsx)|**/__tests__/*.(js|jsx|ts|tsx)"
+    ],
+    "testURL": "http://localhost/",
+    "watchPlugins": [
+      "jest-watch-typeahead/filename",
+      "jest-watch-typeahead/testname"
+    ]
+  }
+}

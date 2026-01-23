@@ -1,0 +1,43 @@
+{
+  "phenologicalEvolution": {
+    "notification": {
+      "save": "Phenological Evolution added successfully",
+      "edit": "Phenological Evolution edited successfully",
+      "error": "Phenological Evolution deleted successfully",
+      "errorError": "The Phenological Evolution could not be deleted",
+      "editError": "The Phenological Evolution could not be edited",
+      "saveError": "The Phenological Evolution could not be saved",
+      "listError": "Error loading Phenological Evolution list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Phenological Evolution",
+      "action": "Actions",
+      "state": "State",
+      "changeDate": "Change Date",
+      "location": "Location",
+      "cropCycle": "Crop Cycle",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search",
+      "varietyList": "Variety",
+      "selected": "Phenological State"
+    },
+    "fields": {
+      "state": "State",
+      "changeDate": "Change Date",
+      "location": "Location",
+      "cropCycle": "Crop Cycle",
+      "varietyList": "Variety"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that Phenological Evolution",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

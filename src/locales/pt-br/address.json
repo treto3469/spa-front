@@ -1,0 +1,42 @@
+{
+  "address": {
+    "notification": {
+      "save": "Endereço adicionado com sucesso",
+      "edit": "Endereço editado com sucesso",
+      "error": "Endereço excluído com sucesso",
+      "errorError": "O endereço não pôde ser excluído",
+      "editError": "O endereço não pôde ser editado",
+      "saveError": "O endereço não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de endereços"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Endereço",
+      "name": "Nome",
+      "action": "Ações",
+      "address1": "Endereço",
+      "mod": "Modificado",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "address1": "Endereço 1",
+      "address2": "Endereço 2",
+      "city": "Cidade",
+      "country": "País",
+      "state": "Estado",
+      "zipCode": "Código Postal"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse endereço",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "items": {
+    "notification": {
+      "save": "Product successfully added",
+      "edit": "Product successfully edited",
+      "error": "Product successfully removed",
+      "errorError": "The product could not be removed",
+      "editError": "The product could not be edited",
+      "saveError": "The product could not be saved",
+      "listError": "Error loading product list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Products",
+      "name": "Name",
+      "action": "Actions",
+      "items": "Product Group",
+      "itemEnabled": "Status",
+      "isEquipment": "Equipment",
+      "isFixedAsset": "Fixed asset",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "comments": "Comment",
+      "commentsHint": "Product Annotation",
+      "code": "Identification code",
+      "endOfLife": "Expiration Date",
+      "defaultMaterialRequestType": "Default material type",
+      "serialNoSeries": "Serial number",
+      "description": "Description",
+      "hintDescription": "Product description",
+      "countryOfOrigin": "Country of origin",
+      "customsTariff": "Customs tariff",
+      "warrantyDays": "Warranty days",
+      "standardRate": "Standard rate",
+      "openingStock": "Opening stock",
+      "leadTimeDays": "Days of delivery time",
+      "minOrderQty": "Minimum order",
+      "weight": "Weight",
+      "shelfLifeDays": "Days of useful life",
+      "isPurchasedItem": "It is the purchased item",
+      "itemEnabled": "On",
+      "isStockItem": "It's an article in stock",
+      "includeInManufacturing": "Include in manufacturing",
+      "hasNoSerial": "It has serial number",
+      "deliveryBySupplier": "Delivered by the supplier",
+      "isSubcontractedItem": "Subcontracted article",
+      "isSaleItem": "Sale item",
+      "itemGroup": "Product group",
+      "stockMeasurementUnit": "Unit of measure",
+      "weightMeasurementUnit": "Unit of measure of weight",
+      "purchaseMeasurementUnit": "Purchase measurement unit",
+      "saletMeasurementUnit": "Unit of measure of sale",
+      "isEquipment": "It's equipment",
+      "isFixedAsset": "It is fixed asset",
+      "equipment": "Equipment",
+      "brand": "Brand",
+      "count": "Quantity",
+      "useFuel": "Use fuel",
+      "equipmentType": "Type of equipment",
+      "equipmentModel": "Equipment model",
+      "equipmentGroup": "Team group",
+      "measurementUnit": "Consumption"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that product",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Purchase": "Purchase",
+      "Material_transfer": "Transfer of material",
+      "Material_issue": "Issuance of material",
+      "Manufacture": "Manufacturer"
+    },
+    "tabs": {
+      "inventory": "Inventory",
+      "purchase": "Purchase",
+      "sales": "Sales"
+    }
+  }
+}

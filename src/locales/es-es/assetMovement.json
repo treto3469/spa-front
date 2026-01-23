@@ -1,0 +1,38 @@
+{
+  "assetMovement": {
+    "notification": {
+      "save": "Movimiento adicionado(a) satisfactoriamente",
+      "edit": "Movimiento editado(a) satisfactoriamente",
+      "error": "Movimiento eliminado(a) satisfactoriamente",
+      "errorError": "El movimiento no pudo ser eliminado(a)",
+      "editError": "El movimiento no pudo ser editado(a)",
+      "saveError": "El movimiento no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de movimiento"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Movimiento de Activos",
+      "projectTask": "Tarea",
+      "postingDate": "Fecha del movimiento",
+      "mod": "Modificado",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "projectTask": "Tarea",
+      "postingDate": "Fecha del movimiento",
+      "assetMovementDetailList": "Activos"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) movimiento",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

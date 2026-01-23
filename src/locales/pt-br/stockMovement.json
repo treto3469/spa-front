@@ -1,0 +1,89 @@
+{
+  "stockMovement": {
+    "notification": {
+      "save": "Movimento adicionado com sucesso",
+      "edit": "Movimento editado com sucesso",
+      "error": "Movimento removido com sucesso",
+      "errorError": "O movimento não pôde ser excluído",
+      "editError": "O movimento não pôde ser editado",
+      "saveError": "O movimento não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de movimentos",
+      "errorErrorRepeat": "Esse número de série ou lote já existe"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Movimento de armazém",
+      "name": "Nome",
+      "postingDate": "Data",
+      "purposeType": "Finalidade",
+      "remarks": "Observações",
+      "type": "Type",
+      "count": "Quantidade",
+      "item": "Produto",
+      "sourceWarehouse": "Source store",
+      "targetWarehouse": "Target store",
+      "batch": "Lote",
+      "barCode": "Código de barras",
+      "serialNo": "Número de série",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "newDetail": "Detalhe",
+      "newCode": "Código",
+      "valuationRate": "Custo do Unidade",
+      "stockMeasurementUnit": "Unidade de medida",
+      "warehouse": "Armazém",
+      "stockValue": "Custo Total",
+      "currentCount": "Valor total",
+      "titleInventory": "Inventário",
+      "search": "Pesquisa"
+    },
+    "fields": {
+      "name": "Nome",
+      "postingDate": "Data",
+      "purposeType": "Finalidade",
+      "remarks": "Observações",
+      "maintenance": "Maintenance",
+      "projectTask": "Tarefa",
+      "valuationRate": "Custo",
+      "count": "Quantidade",
+      "item": "Produto",
+      "stockMeasurementUnit": "Unidade de medida",
+      "sourceWarehouse": "Source store",
+      "targetWarehouse": "Target store",
+      "batch": "Lote",
+      "barCode": "Código de barras",
+      "serialNo": "Número de série",
+      "actionWarehouse": "Ação"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja eliminar esse movimento",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Material_issue": "Emissão de material",
+      "Material_receipt": "Recebimento de material",
+      "Material_transfer": "Transferência de material",
+      "Material_transfer_manufacture": "Fabricação por transferência de material",
+      "Material_consumption_manufacture": "Fabricação de consumo de material",
+      "Manufacture": "Fabricação",
+      "Repack": "Reembalar",
+      "Subcontract": "Subcontrato",
+      "in": "Entrada",
+      "out": "Saída",
+      "transfer": "Transferir",
+      "Company": "Empresa",
+      "Supplier": "Fornecedor",
+      "Customer": "Cliente"
+    },
+    "text": {
+      "of": "do",
+      "to": "para"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "equipment": {
+    "notification": {
+      "saveM": "Modelo adicionado com sucesso",
+      "saveT": "Tipo adicionado com sucesso",
+      "saveG": "Grupo adicionado com sucesso",
+      "editM": "Modelo editado com sucesso",
+      "editT": "Tipo editado com sucesso",
+      "editG": "Grupo editado com sucesso",
+      "errorM": "Modelo removido com sucesso",
+      "errorT": "Tipo removido com sucesso",
+      "errorG": "Grupo removido com sucesso",
+      "errorErrorM": "O modelo não pôde ser excluído",
+      "errorErrorT": "O tipo não pôde ser excluído",
+      "errorErrorG": "O grupo não pôde ser excluído",
+      "editErrorM": "O modelo não pôde ser editado",
+      "editErrorT": "O tipo não pôde ser editado",
+      "editErrorG": "O grupo não pôde ser editado",
+      "saveErrorM": "O modelo não pôde ser salvo",
+      "saveErrorT": "O tipo não pôde ser salvo",
+      "saveErrorG": "O grupo não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de equipamentos"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Equipamento",
+      "group": "Grupo",
+      "name": "Nome",
+      "type": "Tipo",
+      "modify": "Modificado",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "group": "Grupo",
+      "name": "Nome",
+      "type": "Type"
+    },
+    "group": {
+      "model": "Modelo",
+      "type": "Tipo",
+      "group": "Grupo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir este Equipamento",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

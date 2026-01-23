@@ -1,0 +1,2 @@
+import './tiptapVuetify';
+import './highcharts';

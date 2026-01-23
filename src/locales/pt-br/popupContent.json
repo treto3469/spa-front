@@ -1,0 +1,16 @@
+{
+  "popupContent": {
+    "monitoring": {
+      "title": "Lote:",
+      "subtitle": "Fazenda:",
+      "state": "Estado:",
+      "table": {
+        "title": "Tarefa",
+        "areaPlan": "Área planejada",
+        "areaWorked": "Área Trabalhada",
+        "progress": "Progresso",
+        "total": "TOTAL"
+      }
+    }
+  }
+}

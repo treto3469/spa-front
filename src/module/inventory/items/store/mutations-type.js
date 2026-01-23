@@ -1,0 +1,9 @@
+export const SET_ITEMS_LIST = 'SET_ITEMS_LIST';
+export const SET_COUNTRY_LIST = 'SET_COUNTRY_LIST';
+export const SET_ITEM_SELECTED = 'SET_ITEM_SELECTED';
+export const RESET = 'RESET';
+export const ADD_ITEMS_LIST = 'ADD_ITEMS_LIST';
+export const EDIT_ITEMS_ITEM = 'EDIT_ITEMS_ITEM';
+export const DELETE_ITEMS_ITEM = 'DELETE_ITEMS_ITEM';
+export const SET_EDIT_OR_ADD = 'SET_EDIT_OR_ADD';
+export const SET_INVENTORY_LIST = 'SET_INVENTORY_LIST';

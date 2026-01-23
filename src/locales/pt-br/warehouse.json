@@ -1,0 +1,42 @@
+{
+  "warehouse": {
+    "notification": {
+      "save": "Loja adicionada com sucesso",
+      "edit": "Loja editada com sucesso",
+      "error": "Loja excluída com sucesso",
+      "errorError": "Não foi possível excluir a loja",
+      "editError": "Não foi possível editar a loja",
+      "saveError": "Não foi possível salvar a loja",
+      "listError": "Erro ao carregar a lista de armazenamento",
+      "cycleError": "Dependência cíclica que pai da loja é seu filho"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Warehouse",
+      "name": " Nome",
+      "address": "Endereço",
+      "parent": "Pertence a",
+      "group": "É grupo",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": " Nome",
+      "address": "Endereço",
+      "phone": "Telephone",
+      "parent": "Pertence a",
+      "isGroup": "É um grupo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esta loja",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "diseaseDamageVariants": {
+    "notification": {
+      "save": "Successfully added variant",
+      "edit": "Successfully edited variant",
+      "error": "Variant successfully removed",
+      "errorError": "The Variant could not be deleted",
+      "editError": "The Variant could not be edited",
+      "saveError": "The Variant could not be saved",
+      "listError": "Error loading variant list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Variant",
+      "cropStage": "Cultivation stage",
+      "damageLocation": "Place of damage",
+      "causalAgent": "Scientific name of the causal agent",
+      "crop": "Cultivation",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "cropStage": "Cultivation stage",
+      "damageLocation": "Place of damage",
+      "image": "Image",
+      "crop": "Cultivation",
+      "causalAgent": "Scientific name of the causal agent",
+      "diseaseExposureVariantsList": "List of diseases",
+      "selectedPlagueVariant": "Select a pest",
+      "plagueDamageVariantsList": "Select a variant",
+      "variety": "Variety"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that Variant",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Germination": "Germination",
+      "Sprouting": "Sprouting",
+      "Growing": "Growth",
+      "Flowering": "Flowering",
+      "Fruiting": "Fructification",
+      "Roots": "Roots",
+      "Buds": "Buds",
+      "Stem": "Stem",
+      "Flowers": "Flowers",
+      "Fruits": "Fruits",
+      "Leaves": "Leaves",
+      "Pods": "Pods",
+      "Petioles": "Petioles",
+      "Peduncles": "Peduncles",
+      "Seeds": "Seeds",
+      "Branches": "Branches",
+      "Spike": "Spike",
+      "Cob": "Cob",
+      "Grain": "Grain"
+    }
+  }
+}

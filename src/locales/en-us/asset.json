@@ -1,0 +1,58 @@
+{
+  "asset": {
+    "notification": {
+      "save": "Asset successfully added",
+      "edit": "Active edited successfully",
+      "error": "Asset successfully removed",
+      "errorError": "The address could not be deleted",
+      "editError": "The address could not be edited",
+      "saveError": "The address could not be saved",
+      "listError": "Error loading asset list",
+      "dateError": "Ya existe un consumo para ese día"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Assets",
+      "name": "Name",
+      "assetOwner": "Asset owner",
+      "code": "Code",
+      "purchaseDate": "Date of purchase",
+      "serialNo": "Serial number",
+      "count": "Quantity",
+      "registrationDate": "Date",
+      "measurementUnit": "Unit",
+      "new": "New consumption fuel",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "assetOwner": "Asset owner",
+      "code": "Code",
+      "purchaseDate": "Date of purchase",
+      "serialNo": "Serial number",
+      "item": "Product",
+      "address": "Address",
+      "fuelConsumptionList": "Fuel consumption list",
+      "count": "Quantity",
+      "registrationDate": "Date",
+      "measurementUnit": "Unit"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that asset",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Company": "Company",
+      "Supplier": "Supplier",
+      "Customer": "Customer"
+    }
+  }
+}

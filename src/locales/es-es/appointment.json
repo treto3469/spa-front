@@ -1,0 +1,59 @@
+{
+  "appointment": {
+    "notification": {
+      "save": "Apuntamiento adicionado(a) satisfactoriamente",
+      "edit": "Apuntamiento editado(a) satisfactoriamente",
+      "error": "Apuntamiento eliminado(a) satisfactoriamente",
+      "errorError": "El apuntamiento no pudo ser eliminado(a)",
+      "editError": "El apuntamiento no pudo ser editado(a)",
+      "saveError": "El apuntamiento no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de apuntamiento"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Apuntamiento",
+      "titleEquipment": "Equipos",
+      "titleMProduced": "Producción",
+      "titleMRequired": "Insumos",
+      "action": "Acciones",
+      "item": "Item",
+      "rate": "Costo",
+      "amount": "Cantidad",
+      "quantity": "Dosis",
+      "area": "Area",
+      "duration": "Duración",
+      "workerCost": "Costo por trabajador",
+      "workerCount": "Cantidad de trabajadores",
+      "startDate": "Fecha de inicio",
+      "endDate": "Fecha de finalización",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "item": "Item",
+      "rate": "Costo",
+      "amount": "Cantidad",
+      "quantity": "Dosis",
+      "area": "Area",
+      "duration": "Duración",
+      "workerCost": "Costo por trabajador",
+      "workerCount": "Cantidad de trabajadores",
+      "startDate": "Fecha de inicio",
+      "endDate": "Fecha de finalización",
+      "locationList": "Lista de ubicaciones",
+      "itemBill": "Insumos preseleccionados",
+      "itemDiff": "Otros"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) apuntamiento",
+      "message1": "Esta seguro que desea eliminar este(a) {type}",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

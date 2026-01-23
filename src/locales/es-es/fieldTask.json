@@ -1,0 +1,35 @@
+{
+  "fieldTask": {
+    "notification": {
+      "save": "Tarea de campo adicionado(a) satisfactoriamente",
+      "edit": "Tarea de campo editado(a) satisfactoriamente",
+      "error": "Tarea de campo eliminado(a) satisfactoriamente",
+      "errorError": "El Tarea de campo no pudo ser eliminado(a)",
+      "editError": "El Tarea de campo no pudo ser editado(a)",
+      "saveError": "El Tarea de campo no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de Tarea de campo"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Tareas de campo",
+      "name": "Nombre",
+      "action": "Acciones",
+      "mod": "Modificado",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Tarea de campo",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

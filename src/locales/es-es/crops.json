@@ -1,0 +1,66 @@
+{
+  "crops": {
+    "notification": {
+      "save": "Cultivo adicionado(a) satisfactoriamente",
+      "edit": "Cultivo editado(a) satisfactoriamente",
+      "error": "Cultivo eliminado(a) satisfactoriamente",
+      "errorError": "El cultivo no pudo ser eliminado(a)",
+      "editError": "El cultivo no pudo ser editado(a)",
+      "saveError": "El cultivo no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de cultivo"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Cultivos",
+      "basic": "Datos Básicos",
+      "advance": "Datos Avanzados",
+      "activities": "Actividades",
+      "action": "Acciones",
+      "cropName": "Nombre",
+      "titleT": "Título",
+      "scientificName": "Nombre Científico",
+      "cropType": "Tipo de Cultivo",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar",
+      "space": "Espaciado",
+      "newVariant": "Variante",
+      "newPhenotypes": "Estado Fenologico",
+      "color": "Color",
+      "resistant": "Resistente"
+    },
+    "fields": {
+      "cropName": "Nombre",
+      "title": "Título",
+      "scientificName": "Nombre Científico",
+      "cropType": "Tipo de Cultivo",
+      "category": "Categoría",
+      "cropSpacing": "Espacio del Cultivo",
+      "cropSpacingUm": "UM Espacio del cultivo",
+      "rowSpacing": "Espacio entre Filas",
+      "rowSpacingUm": "UM Espacio entre Filas",
+      "plantingArea": "Área a Evaluación/Rendimiento",
+      "plantingAreaUm": "UM Área a Evaluar",
+      "yield": "Rendimiento",
+      "yieldUm": "UM del Rendimiento",
+      "color": "Color",
+      "days": "dias",
+      "phenologicalState": "Estado Fenologico",
+      "resistant": "Es una variante resistente"
+    },
+    "select": {
+      "Annual": "Anual",
+      "Biennial": "Bienial",
+      "Perennial": "Perenne"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) cultivo",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

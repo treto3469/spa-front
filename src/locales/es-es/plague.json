@@ -1,0 +1,45 @@
+{
+  "plague": {
+    "notification": {
+      "save": "Plaga adicionado(a) satisfactoriamente",
+      "edit": "Plaga editado(a) satisfactoriamente",
+      "error": "Plaga eliminado(a) satisfactoriamente",
+      "errorError": "La Plaga no pudo ser eliminado(a)",
+      "editError": "La Plaga no pudo ser editado(a)",
+      "saveError": "La Plaga no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de Plaga"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Plagas",
+      "name": "Nombre",
+      "scientificName": "Nombre cientifico",
+      "commonName": "Nombre comun",
+      "comments": "Comentario",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "scientificName": "Nombre cientifico",
+      "commonName": "Nombre comun",
+      "comments": "Comentario",
+      "hint": "Anotacion sobre la plaga",
+      "controlDescription": "Descripción del control",
+      "description": "Descripción",
+      "image": "Imagen general de la plaga",
+      "write-something": "Escribe algo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Plaga",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

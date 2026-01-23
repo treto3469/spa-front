@@ -1,0 +1,35 @@
+{
+  "fieldTask": {
+    "notification": {
+      "save": "Tarefa do Campo adicionado com sucesso",
+      "edit": "Tarefa do Campo editado com sucesso",
+      "error": "Tarefa do Campo excluído com sucesso",
+      "errorError": "O Tarefa do Campo não pôde ser excluído",
+      "editError": "O Tarefa do Campo não pôde ser editado",
+      "saveError": "O Tarefa do Campo não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de endereços"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Tarefa do Campo",
+      "name": "Nome",
+      "action": "Ações",
+      "mod": "Modificado",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse Tarefa do Campo",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

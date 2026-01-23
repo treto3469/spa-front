@@ -1,0 +1,66 @@
+{
+  "crops": {
+    "notification": {
+      "save": "Cultivo adicionado com sucesso",
+      "edit": "Cultivo editado com sucesso",
+      "error": "Cultivo excluído com sucesso",
+      "errorError": "O cultivo não pôde ser excluído",
+      "editError": "O cultivo não pôde ser editado",
+      "saveError": "O cultivo não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de cultivo"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Cultivos",
+      "basic": "Dados básicos",
+      "advance": "Dados avançados",
+      "activities": "Atividades",
+      "action": "Ações",
+      "cropName": "Nome",
+      "titleT": "Título",
+      "scientificName": "Nome Científico",
+      "cropType": "Tipo de colheita",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar",
+      "space": "espaçamento",
+      "newVariant": "variante",
+      "newPhenotypes": "Estado Fenologico",
+      "color": "Cor",
+      "resistant": "Resistente"
+    },
+    "fields": {
+      "cropName": "Nome",
+      "title": "Título",
+      "scientificName": "Nome Científico",
+      "cropType": "Tipo de colheita",
+      "category": "Categoria",
+      "cropSpacing": "Espaçamento das culturas",
+      "cropSpacingUm": "Espaçamento de recorte UM",
+      "rowSpacing": "Espaçamento entre linhas",
+      "rowSpacingUm": "Espaçamento entre linhas UM",
+      "plantingArea": "Área a Avaliar / Desempenho",
+      "plantingAreaUm": "Área a Avaliar UM",
+      "yield": "Rendimento",
+      "yieldUm": "Rendimento UM",
+      "color": "Cor",
+      "days": "dias",
+      "phenologicalState": "Estado Fenólogico",
+      "resistant": "É uma variante resistente"
+    },
+    "select": {
+      "Annual": "Anual",
+      "Biennial": "Bienial",
+      "Perennial": "Perene"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja remover esta cultura?",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

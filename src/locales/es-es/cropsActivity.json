@@ -1,0 +1,56 @@
+{
+  "cropsActivity": {
+    "notification": {
+      "save": "Actividades adicionado(a) satisfactoriamente",
+      "edit": "Actividades editado(a) satisfactoriamente",
+      "error": "Actividades eliminado(a) satisfactoriamente",
+      "errorError": "El actividades no pudo ser eliminado(a)",
+      "editError": "El actividades no pudo ser editado(a)",
+      "saveError": "El actividades no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de actividades",
+      "dayError": "El último día debe ser mayor que el inicial.",
+      "dayMaxError": "Las actividades no pueden durar más de {dayMax} días."
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Actividades",
+      "name": "Nombre",
+      "action": "Acciones",
+      "crop": "Cultivo",
+      "priority": "Prioridad",
+      "startDay": "Día de Inicio",
+      "endDay": "Día Fin",
+      "holidaysManagement": "Ignorar Vacaciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "priority": "Prioridad",
+      "startDay": "Día de Inicio",
+      "endDay": "Día Fin",
+      "crop": "Cultivo",
+      "fieldTask": "Tarea de Campo",
+      "holidaysManagement": "Ignorar Vacaciones"
+    },
+    "select": {
+      "Low": "Baja",
+      "Medium": "Media",
+      "High": "Alta",
+      "Urgent": "Urgente",
+      "Ignore_holidays": "Ignorar días festivos",
+      "Previous_business_day": "Día hábil anterior",
+      "Next_business_day": "Día hábil siguiente"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) actividad",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

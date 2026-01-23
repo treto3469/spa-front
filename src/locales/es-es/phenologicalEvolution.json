@@ -1,0 +1,43 @@
+{
+  "phenologicalEvolution": {
+    "notification": {
+      "save": "Evolución fenológica adicionado(a) satisfactoriamente",
+      "edit": "Evolución fenológica editado(a) satisfactoriamente",
+      "error": "Evolución fenológica eliminado(a) satisfactoriamente",
+      "errorError": "El Evolución fenológica no pudo ser eliminado(a)",
+      "editError": "El Evolución fenológica no pudo ser editado(a)",
+      "saveError": "El Evolución fenológica no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de Evolución fenológica"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Evolución fenológica",
+      "action": "Acciones",
+      "state": "Estado",
+      "changeDate": "Fecha del Cambio",
+      "location": "Ubicación",
+      "cropCycle": "Ciclo de cultivo",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar",
+      "varietyList": "Variedad",
+      "selected": "Estado Fenológico"
+    },
+    "fields": {
+      "state": "Estado",
+      "changeDate": "Fecha del Cambio",
+      "location": "Ubicación",
+      "cropCycle": "Ciclo de cultivo",
+      "varietyList": "Variedad"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Evolución fenológica",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

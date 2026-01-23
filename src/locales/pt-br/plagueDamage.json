@@ -1,0 +1,52 @@
+{
+  "plagueDamage": {
+    "notification": {
+      "save": "Dano adicionado com sucesso",
+      "edit": "Dano editado com sucesso",
+      "error": "Dano removido com sucesso",
+      "errorError": "Não foi possível remover o dano",
+      "editError": "Não foi possível editar o dano",
+      "saveError": "Não foi possível salvar o dano",
+      "listError": "Erro ao carregar a lista de danos"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Danos",
+      "damageLocation": "Local do dano",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "title": "Title",
+      "description": "Descrição",
+      "damageLocation": "Local do dano"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja eliminar esse dano",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Roots": "Raízes",
+      "Buds": "Buds",
+      "Stem": "Haste",
+      "Flowers": "Flores",
+      "Fruits": "Frutas",
+      "Leaves": "Folhas",
+      "Pods": "Vagens",
+      "Petioles": "pecíolos",
+      "Peduncles": "Pedúnculos",
+      "Seeds": "Sementes",
+      "Branches": "Ramos",
+      "Spike": "Espigão",
+      "Cob": "Espiga",
+      "Grain": "Grão"
+    }
+  }
+}

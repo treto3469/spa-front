@@ -1,0 +1,45 @@
+{
+  "agricultureCriteria": {
+    "notification": {
+      "save": "Criterio adicionado(a) satisfactoriamente",
+      "edit": "Criterio editado(a) satisfactoriamente",
+      "error": "Criterio eliminado(a) satisfactoriamente",
+      "errorError": "El criterio no pudo ser eliminado(a)",
+      "editError": "El criterio no pudo ser editado(a)",
+      "saveError": "El criterio no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de criterios"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Criterio de Agricultura",
+      "name": "Nombre",
+      "action": "Acciones",
+      "group": "Grupo",
+      "mod": "Modificado",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "select": "Criterio de Agrupacion"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) criterio",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Soil": "Suelo",
+      "Plant": "Planta",
+      "Weather": "Clima",
+      "Texture": "Textura",
+      "Water": "Agua",
+      "Fertilizer": "Fertilizante"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "plagueDamageVariants": {
+    "notification": {
+      "save": "Variante adicionado(a) satisfactoriamente",
+      "edit": "Variante editado(a) satisfactoriamente",
+      "error": "Variante eliminado(a) satisfactoriamente",
+      "errorError": "La Variante no pudo ser eliminado(a)",
+      "editError": "La Variante no pudo ser editado(a)",
+      "saveError": "La Variante no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de Variante"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Variante",
+      "cropStage": "Etapa del cultivo",
+      "mouthPiece": "Aparato bucal",
+      "crop": "Cultivo",
+      "plagueStatus": "Estado de la plaga",
+      "plagueDamage": "Daño de la plaga",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "cropStage": "Etapa del cultivo",
+      "mouthPiece": "Aparato bucal",
+      "image": "Imagen del daño",
+      "crop": "Cultivo",
+      "plagueStatus": "Estado de la plaga",
+      "plagueDamage": "Daño de la plaga",
+      "selectedDisease": "Seleccione una Enfermedad",
+      "selectedDiseaseVariant": "Seleccione una variante",
+      "diseaseExposureVariantsList": "Lista de enfermedades",
+      "variety": "Variedad"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Variante",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Germination": "Germinación",
+      "Sprouting": "Brotación",
+      "Growing": "Crecimiento",
+      "Flowering": "Floración",
+      "Fruiting": "Fructificación",
+      "Stingter_Sucker": "Picador Chupador",
+      "Chewer": "Masticador",
+      "Licker": "Lamedor",
+      "Scratcher": "Raspador"
+    }
+  }
+}

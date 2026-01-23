@@ -1,0 +1,89 @@
+{
+  "stockMovement": {
+    "notification": {
+      "save": "Movement successfully added",
+      "edit": "Movement successfully edited",
+      "error": "Movement successfully removed",
+      "errorError": "The movement could not be deleted",
+      "editError": "The movement could not be edited",
+      "saveError": "The movement could not be saved",
+      "listError": "Error loading movement list",
+      "errorErrorRepeat": "That serial or lot number already exists"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Warehouse Movement",
+      "name": "Name",
+      "postingDate": "Date",
+      "purposeType": "Purpose",
+      "remarks": "Observations",
+      "type": "Type",
+      "count": "Quantity",
+      "item": "Product",
+      "sourceWarehouse": "Source store",
+      "targetWarehouse": "Target store",
+      "batch": "Lot",
+      "barCode": "Barcode",
+      "serialNo": "Serial Number",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "newDetail": "Detail",
+      "newCode": "Code",
+      "valuationRate": "Unit Cost",
+      "stockMeasurementUnit": "Unit of Measure",
+      "warehouse": "Warehouse",
+      "stockValue": "Total Cost",
+      "currentCount": "Total amount",
+      "titleInventory": "Inventory",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "postingDate": "Date",
+      "purposeType": "Purpose",
+      "remarks": "Observations",
+      "maintenance": "Maintenance",
+      "projectTask": "Task",
+      "valuationRate": "Cost",
+      "count": "Quantity",
+      "item": "Product",
+      "stockMeasurementUnit": "Unit of Measure",
+      "sourceWarehouse": "Source store",
+      "targetWarehouse": "Target store",
+      "batch": "Lot",
+      "barCode": "Barcode",
+      "serialNo": "Serial Number",
+      "actionWarehouse": "Action"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to eliminate that movement",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Material_issue": "Issuance of material",
+      "Material_receipt": "Receipt of material",
+      "Material_transfer": "Transfer of material",
+      "Material_transfer_manufacture": "Material transfer manufacturing",
+      "Material_consumption_manufacture": "Manufacture of material consumption",
+      "Manufacture": "Manufacture",
+      "Repack": "Repacking",
+      "Subcontract": "Subcontract",
+      "in": "Entry",
+      "out": "Exit",
+      "transfer": "Transfer",
+      "Company": "Company",
+      "Supplier": "Supplier",
+      "Customer": "Customer"
+    },
+    "text": {
+      "of": "of",
+      "to": "to"
+    }
+  }
+}

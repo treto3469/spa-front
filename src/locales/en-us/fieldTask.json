@@ -1,0 +1,35 @@
+{
+  "fieldTask": {
+    "notification": {
+      "save": "Field Task added successfully",
+      "edit": "Field Task edited successfully",
+      "error": "Field Task deleted successfully",
+      "errorError": "The Field Task could not be deleted",
+      "editError": "The Field Task could not be edited",
+      "saveError": "The Field Task could not be saved",
+      "listError": "Error loading field task list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Field Task",
+      "name": "Name",
+      "action": "Actions",
+      "mod": "Modified",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that field task",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

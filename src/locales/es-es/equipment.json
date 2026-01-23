@@ -1,0 +1,56 @@
+{
+  "equipment": {
+    "notification": {
+      "saveM": "Modelo adicionado(a) satisfactoriamente",
+      "saveT": "Tipo adicionado(a) satisfactoriamente",
+      "saveG": "Grupo adicionado(a) satisfactoriamente",
+      "editM": "Modelo editado(a) satisfactoriamente",
+      "editT": "Tipo editado(a) satisfactoriamente",
+      "editG": "Grupo editado(a) satisfactoriamente",
+      "errorM": "Modelo eliminado(a) satisfactoriamente",
+      "errorT": "Tipo eliminado(a) satisfactoriamente",
+      "errorG": "Grupo eliminado(a) satisfactoriamente",
+      "errorErrorM": "El Modelo no pudo ser eliminado(a)",
+      "errorErrorT": "El Tipo no pudo ser eliminado(a)",
+      "errorErrorG": "El Grupo no pudo ser eliminado(a)",
+      "editErrorM": "El Modelo no pudo ser editado(a)",
+      "editErrorT": "El Tipo no pudo ser editado(a)",
+      "editErrorG": "El Grupo no pudo ser editado(a)",
+      "saveErrorM": "El Modelo no pudo ser salvado(a)",
+      "saveErrorT": "El Tipo no pudo ser salvado(a)",
+      "saveErrorG": "El Grupo no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de equipo"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Equipos",
+      "group": "Grupo",
+      "name": "Nombre",
+      "type": "Tipo",
+      "modify": "Modificado",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "group": "Grupo",
+      "name": "Nombre",
+      "type": "Tipo"
+    },
+    "group": {
+      "model": "Modelo",
+      "type": "Tipo",
+      "group": "Grupo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Equipamiento",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

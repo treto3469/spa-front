@@ -1,0 +1,54 @@
+{
+  "itemPrice": {
+    "notification": {
+      "save": "Precio adicionado(a) satisfactoriamente",
+      "edit": "Precio editado(a) satisfactoriamente",
+      "error": "Precio eliminado(a) satisfactoriamente",
+      "errorError": "El precio no pudo ser eliminado(a)",
+      "editError": "El precio no pudo ser editado(a)",
+      "saveError": "El precio no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de precios",
+      "validFromError": "La fecha inicial ya se encuentra dentro de un rango previamente seleccionado",
+      "validUptoError": "La fecha final ya se encuentra dentro de un rango previamente seleccionado"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Precios de los Productos",
+      "name": "Nombre del Producto",
+      "action": "Acciones",
+      "currency": "Moneda",
+      "notes": "Notas",
+      "validFrom": "Fecha de Validez",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "notes": "Notas",
+      "reference": "Precio de referencia",
+      "validFrom": "Valido desde",
+      "validUpto": "Valido hasta",
+      "minimumQty": "Minima cantidad",
+      "rate": "Precio",
+      "currency": "Moneda",
+      "item": "Producto",
+      "comments": "Comentario",
+      "priceType": "Precio de",
+      "hint": "Anotacion sobre precio"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) precio",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "buying": "Compra",
+      "selling": "Venta"
+    }
+  }
+}

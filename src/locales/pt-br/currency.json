@@ -1,0 +1,51 @@
+{
+  "currency": {
+    "notification": {
+      "save": "Moeda adicionada com sucesso",
+      "edit": "Moeda editada com sucesso",
+      "error": "Moeda removida com sucesso",
+      "errorError": "Não foi possível remover a moeda",
+      "editError": "A moeda não pôde ser editada",
+      "saveError": "A moeda não pôde ser salva",
+      "listError": "Erro ao carregar a lista de moedas"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Moedas",
+      "name": "Nome",
+      "fractionName": "Nome da fração",
+      "symbol": "Symbol",
+      "enabled": "Active",
+      "action": "Ações",
+      "description": "Descrição",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "fractionName": "Nome da fração",
+      "symbol": "Symbol",
+      "enabled": "Active",
+      "transactionUnits": "Fração da moeda",
+      "smallestFractionValue": "Valor mínimo da fração",
+      "thousandSeparator": "Milhares de separadores",
+      "transactionCount": "Comprimento da fração",
+      "symbolPosition": "Posição do símbolo",
+      "description": "Descrição"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir essa moeda",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "position": {
+      "front": "Na frente",
+      "end": "No final"
+    }
+  }
+}

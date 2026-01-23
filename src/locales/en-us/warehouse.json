@@ -1,0 +1,42 @@
+{
+  "warehouse": {
+    "notification": {
+      "save": "Store added successfully",
+      "edit": "Store edited successfully",
+      "error": "Store successfully deleted",
+      "errorError": "The Store could not be deleted",
+      "editError": "The Store could not be edited",
+      "saveError": "The Store could not be saved",
+      "listError": "Error loading the storage list",
+      "cycleError": "Cyclic dependency that Store parent is your child"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Warehouse",
+      "name": "Name",
+      "address": "Address",
+      "parent": "Belonging to",
+      "group": "It's group",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "address": "Address",
+      "phone": "Telephone",
+      "parent": "Belonging to",
+      "isGroup": "It's a Group"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete this store",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

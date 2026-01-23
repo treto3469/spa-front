@@ -1,0 +1,32 @@
+{
+  "diseasePlague": {
+    "notification": {
+      "addReport": "Report successfully added",
+      "reportError": "Error adding the report to the crop cycle",
+      "repeatedError": "That disease or pest is already in the selected cycle"
+    },
+    "table": {
+      "list": "List {title}",
+      "vegetableHealth": "Vegetable Health",
+      "name": "Name",
+      "scientificName": "Scientific name or causative agent",
+      "causes": "Causes",
+      "cycle": "Disease cycle type",
+      "type": "Type",
+      "all": "Everyone",
+      "disease": "Diseases",
+      "plague": "Plagues",
+      "report": "Report",
+      "reportTitle": "Report appearance",
+      "date": "Date",
+      "close": "Is Controlled"
+    },
+    "fields": {
+      "search": "Search"
+    },
+    "dialog": {
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  }
+}

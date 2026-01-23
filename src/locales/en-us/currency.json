@@ -1,0 +1,51 @@
+{
+  "currency": {
+    "notification": {
+      "save": "Currency successfully added",
+      "edit": "Currency successfully edited",
+      "error": "Currency successfully removed",
+      "errorError": "The currency could not be removed",
+      "editError": "The currency could not be edited",
+      "saveError": "The currency could not be saved",
+      "listError": "Error loading the currency list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Coins",
+      "name": "Name",
+      "fractionName": "Fraction Name",
+      "symbol": "Symbol",
+      "enabled": "Active",
+      "description": "Description",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "fractionName": "Fraction Name",
+      "symbol": "Symbol",
+      "enabled": "Active",
+      "fractionUnits": "Currency fraction",
+      "smallestFractionValue": "Minimum value of the fraction",
+      "thousandsSeparator": "Thousands Separator",
+      "fractionCount": "Fraction Length",
+      "symbolPosition": "Symbol position",
+      "description": "Description"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that currency",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "position": {
+      "front": "In front",
+      "end": "In the end"
+    }
+  }
+}

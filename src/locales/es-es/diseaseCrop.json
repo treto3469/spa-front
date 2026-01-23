@@ -1,0 +1,52 @@
+{
+  "diseaseCrop": {
+    "notification": {
+      "save": "Tareas adicionado(a) satisfactoriamente",
+      "edit": "Tareas editado(a) satisfactoriamente",
+      "error": "Tareas eliminado(a) satisfactoriamente",
+      "errorError": "La Tareas no pudo ser eliminado(a)",
+      "editError": "La Tareas no pudo ser editado(a)",
+      "saveError": "La Tareas no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de Tareas",
+      "dayError": "El último día debe ser mayor que el inicial."
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Tareas",
+      "name": "Nombre",
+      "holidaysManagement": "Feriados",
+      "startDay": "Día de Inicio",
+      "endDay": "Día fin",
+      "priority": "Prioridad",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "holidaysManagement": "Feriados",
+      "startDay": "Día de inicio",
+      "endDay": "Día fin",
+      "priority": "Prioridad"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Tareas",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Ignore_holidays": "Ignorar vacaciones",
+      "Previous_business_day": "Día hábil anterior",
+      "Next_business_day": "Siguiente día de negocios",
+      "Low": "Bajo",
+      "Medium": "Medio",
+      "High": "Alto",
+      "Urgent": "Urgente"
+    }
+  }
+}

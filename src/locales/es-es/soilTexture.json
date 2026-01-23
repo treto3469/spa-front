@@ -1,0 +1,66 @@
+{
+  "soilTexture": {
+    "notification": {
+      "save": "Análisis adicionado(a) satisfactoriamente",
+      "edit": "Análisis editado(a) satisfactoriamente",
+      "error": "Análisis eliminado(a) satisfactoriamente",
+      "errorError": "El Análisis no pudo ser eliminado(a)",
+      "editError": "El Análisis no pudo ser editado(a)",
+      "saveError": "El Análisis no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de análisis",
+      "attachment": "Anexo  eliminado(a) satisfactoriamente",
+      "errorAttachment": "El Anexo no pudo ser eliminado(a)"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Textura del Suelo",
+      "name": "Nombre",
+      "comments": "Comentario",
+      "resultDateTime": "Resultado",
+      "action": "Acciones",
+      "value": "Valor",
+      "min": "Mínimo Permisible",
+      "max": "Máximo Permisible",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar",
+      "newCriteria": "Nuevo Criterio"
+    },
+    "fields": {
+      "name": "Nombre",
+      "comments": "Comentario",
+      "soilType": "Tipo de suelo",
+      "siltComposition": "Composición de limo",
+      "clayComposition": "Composición de arcilla",
+      "sandComposition": "Composición de arena",
+      "hint": "Anotacion sobre el análisis",
+      "laboratoryTestingDateTime": "Entrega al laboratorio",
+      "resultDateTime": "Resultados",
+      "collectionDateTime": "Fecha de recolección",
+      "attachment": "Anexo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) análisis",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "clay": "Arcilla",
+      "silty_clay": "Arcillo Limoso",
+      "sandy_clay": "Arcillo Arenoso",
+      "clay_loam": "Franco Arcilloso",
+      "silty_clay_loam": "Franco Arcilloso Limoso",
+      "sandy_clay_loam": "Franco Arcillo Arenoso",
+      "loam": "Franco",
+      "silt_loam": "Franco Limoso",
+      "sandy_loam": "Franco Arenoso",
+      "loamy_sand": "Arenoso Franco",
+      "silt": "Limo",
+      "sand": "Arena"
+    }
+  }
+}

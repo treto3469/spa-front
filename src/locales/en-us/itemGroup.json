@@ -1,0 +1,41 @@
+{
+  "itemGroup": {
+    "notification": {
+      "save": "Group successfully added",
+      "edit": "Group edited successfully",
+      "error": "Group successfully removed",
+      "errorError": "The group could not be deleted",
+      "editError": "The group could not be edited",
+      "saveError": "The group could not be saved",
+      "listError": "Error loading group list",
+      "cycleError": "Cyclic dependency that Group parent is your child"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Product Group",
+      "name": "Name",
+      "action": "Actions",
+      "isGroup": "It's Group",
+      "comments": "Comment",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "isGroup": "It's Group",
+      "comments": "Comment",
+      "parent": "Belonging to",
+      "hint": "Annotation on the product group"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that group",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

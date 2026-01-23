@@ -1,0 +1,49 @@
+{
+  "farms": {
+    "notification": {
+      "save": "Farm added successfully",
+      "edit": "Farm edited successfully",
+      "error": "Farm deleted successfully",
+      "errorError": "The farm could not be deleted",
+      "editError": "The farm could not be edited",
+      "saveError": "The farm could not be saved",
+      "listError": "Error loading farm list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Farms",
+      "name": "Name",
+      "action": "Actions",
+      "code": "Code",
+      "description": "Description",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search",
+      "unit": "Branch"
+    },
+    "fields": {
+      "name": "Name",
+      "code": "Code",
+      "description": "Description",
+      "hint": "Farm Description",
+      "file": "File Upload",
+      "mapping": "Property Mapping Selection",
+      "automatic": "Automatic",
+      "nameUnit": "Name Unit",
+      "unitCode": "Unit Code",
+      "areaTotal": "Total Area",
+      "cdTalhao": "Name of Field",
+      "cdZona": "Zona",
+      "descTalhao": "Field Description"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that farms",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "crops": {
+    "notification": {
+      "save": "Crop added successfully",
+      "edit": "Crop edited successfully",
+      "error": "Crop deleted successfully",
+      "errorError": "The crop could not be deleted",
+      "editError": "The crop could not be edited",
+      "saveError": "The crop could not be saved",
+      "listError": "Error loading crop list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Crop",
+      "basic": "Basic Data",
+      "advance": "Advance Data",
+      "activities": "Activities",
+      "action": "Actions",
+      "cropName": "Name",
+      "titleT": "Title",
+      "scientificName": "Scientific Name",
+      "cropType": "crop Type",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search",
+      "space": "Spacing",
+      "newVariant": "Variant",
+      "newPhenotypes": "Phenotypes",
+      "color": "Color",
+      "resistant": "Resistant"
+    },
+    "fields": {
+      "cropName": "Name",
+      "title": "Title",
+      "scientificName": "Scientific Name",
+      "cropType": "Crop Type",
+      "category": "Category",
+      "cropSpacing": "Crop Spacing",
+      "cropSpacingUm": "Crop Spacing UM",
+      "rowSpacing": "Row Spacing",
+      "rowSpacingUm": "Row Spacing UM",
+      "plantingArea": "Area to Evaluate / Performance",
+      "plantingAreaUm": "Evaluate Area UM",
+      "yield": "Yield",
+      "yieldUm": "Yield UM",
+      "color": "Color",
+      "days": "days",
+      "phenologicalState": "Phenological State",
+      "resistant": "Is resistant variant"
+    },
+    "select": {
+      "Annual": "Annual",
+      "Biennial": "Biennial",
+      "Perennial": "Perennial"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to remove this crop?",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

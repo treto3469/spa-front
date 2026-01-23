@@ -1,0 +1,41 @@
+{
+  "maintenance": {
+    "notification": {
+      "save": "Manutenção adicionada com sucesso",
+      "edit": "Manutenção editada com sucesso",
+      "error": "Manutenção removida com sucesso",
+      "errorError": "Não foi possível remover a manutenção",
+      "editError": "Não foi possível editar a manutenção",
+      "saveError": "Não foi possível salvar a manutenção",
+      "listError": "Erro ao carregar a lista de manutenção",
+      "dateBetween": "A manutenção cruza com outra data já inserida"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Manutenção",
+      "action": "Ações",
+      "initDate": "Data de início",
+      "endDate": "Data final",
+      "asset": "Ativo",
+      "cropCycle": "Ciclo de Cultivo",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "initDate": "Data de início",
+      "endDate": "Data final",
+      "asset": "Ativo",
+      "cropCycle": "Ciclo de Cultivo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja eliminar essa manutenção",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

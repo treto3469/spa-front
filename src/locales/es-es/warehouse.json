@@ -1,0 +1,42 @@
+{
+  "warehouse": {
+    "notification": {
+      "save": "Almacen adicionado(a) satisfactoriamente",
+      "edit": "Almacen editado(a) satisfactoriamente",
+      "error": "Almacen eliminado(a) satisfactoriamente",
+      "errorError": "El Almacen no pudo ser eliminado(a)",
+      "editError": "El Almacen no pudo ser editado(a)",
+      "saveError": "El Almacen no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de almacen",
+      "cycleError": "La dependencia cíclica el Almacen padre es su hijo"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Almacen",
+      "name": "Nombre",
+      "address": "Dirección",
+      "parent": "Pertenece a",
+      "group": "Es grupal",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "address": "Dirección",
+      "phone": "Telefono",
+      "parent": "Pertenece a",
+      "isGroup": "Es un Grupo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) almacen",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

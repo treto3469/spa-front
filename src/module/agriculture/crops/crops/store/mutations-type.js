@@ -1,0 +1,12 @@
+export const SET_CROPS_LIST = 'SET_CROPS_LIST';
+export const ADD_CROPS_LIST = 'ADD_CROPS_LIST';
+export const EDIT_CROPS_ITEM = 'EDIT_CROPS_ITEM';
+export const DELETE_CROPS_ITEM = 'DELETE_CROPS_ITEM';
+export const SET_EDIT_OR_ADD = 'SET_EDIT_OR_ADD';
+export const SET_ITEM_SELECTED = 'SET_ITEM_SELECTED';
+export const SET_VARIANT_SELECTED = 'SET_VARIANT_SELECTED';
+export const RESET = 'RESET';
+export const DELETE_VARIANT = 'DELETE_VARIANT';
+export const EDIT_VARIANT = 'EDIT_VARIANT';
+export const ADD_VARIANT = 'ADD_VARIANT';
+export const RESET_VARIANT = 'RESET_VARIANT';

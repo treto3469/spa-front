@@ -1,0 +1,46 @@
+{
+  "plagueStatus": {
+    "notification": {
+      "save": "Estado adicionado(a) satisfactoriamente",
+      "edit": "Estado editado(a) satisfactoriamente",
+      "error": "Estado eliminado(a) satisfactoriamente",
+      "errorError": "La Estado no pudo ser eliminado(a)",
+      "editError": "La Estado no pudo ser editado(a)",
+      "saveError": "La Estado no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de Estado"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Estado",
+      "name": "Nombre",
+      "insectStatus": "Estado del insecto",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "insectStatus": "Estado del insecto",
+      "image": "Imagen del estado de la plaga"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Estado",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Egg": "Huevo",
+      "Larvae": "Larva",
+      "Nymph": "Ninfa",
+      "Pupa": "Pupa",
+      "Colony": "Colonia",
+      "Adult": "Adulto",
+      "Naiad": "Náyade"
+    }
+  }
+}

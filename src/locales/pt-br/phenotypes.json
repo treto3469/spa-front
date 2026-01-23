@@ -1,0 +1,48 @@
+{
+  "phenotypes": {
+    "notification": {
+      "save": "Fenótipos adicionados com sucesso",
+      "edit": "Fenótipos editados com sucesso",
+      "error": "Fenótipos removidos com sucesso",
+      "errorError": "O fenótipos não pôde ser excluído",
+      "editError": "O fenótipos não pôde ser editado",
+      "saveError": "O fenótipos não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de fenótipos"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Fenótipos",
+      "name": "Nome",
+      "action": "Ações",
+      "group": "Grupo de Culturas",
+      "mod": "Modificado",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "select": "Culturas",
+      "days": "Dias",
+      "varietyList": "Variedade",
+      "lastOrder": "Último Estágio"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja eliminar este fenótipos",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Soil": "Solo",
+      "Plant": "Planta",
+      "Weather": "Clima",
+      "Texture": "Textura",
+      "Water": "Água",
+      "Fertilizer": "Fertilizante"
+    }
+  }
+}

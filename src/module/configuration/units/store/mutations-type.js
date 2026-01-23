@@ -1,0 +1,8 @@
+export const SET_UNITS_LIST = 'SET_UNITS_LIST';
+export const ADD_UNITS_LIST = 'ADD_UNITS_LIST';
+export const EDIT_UNITS_ITEM = 'EDIT_UNITS_ITEM';
+export const DELETE_UNITS_ITEM = 'DELETE_UNITS_ITEM';
+export const SET_EDIT_OR_ADD = 'SET_EDIT_OR_ADD';
+export const SET_ITEM_SELECTED = 'SET_ITEM_SELECTED';
+export const RESET = 'RESET';
+

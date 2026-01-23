@@ -1,0 +1,89 @@
+{
+  "items": {
+    "notification": {
+      "save": "Producto adicionado(a) satisfactoriamente",
+      "edit": "Producto editado(a) satisfactoriamente",
+      "error": "Producto eliminado(a) satisfactoriamente",
+      "errorError": "El producto no pudo ser eliminado(a)",
+      "editError": "El producto no pudo ser editado(a)",
+      "saveError": "El producto no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de producto"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Productos",
+      "name": "Nombre",
+      "action": "Acciones",
+      "items": "Grupo de Productos",
+      "itemEnabled": "Estado",
+      "isEquipment": "Equipamiento",
+      "isFixedAsset": "Activo fijo",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "comments": "Comentario",
+      "commentsHint": "Anotacion sobre el Producto",
+      "code": "Código de identificación",
+      "endOfLife": "Fecha de Vencimiento",
+      "defaultMaterialRequestType": "Tipo de material predeterminado",
+      "serialNoSeries": "Número de serie",
+      "description": "Descripción",
+      "hintDescription": "Descripción del producto",
+      "countryOfOrigin": "País de origen",
+      "customsTariff": "Tarifa aduanal",
+      "warrantyDays": "Dias de garantía",
+      "standardRate": "Tarifa estándar",
+      "openingStock": "Stock de apertura",
+      "leadTimeDays": "Días de tiempo de entrega",
+      "minOrderQty": "Orden minima",
+      "weight": "Peso",
+      "shelfLifeDays": "Días de vida útil",
+      "isPurchasedItem": "Es el artículo comprado",
+      "itemEnabled": "Activado",
+      "isStockItem": "Es artículo en stock",
+      "includeInManufacturing": "Incluir en fabricación",
+      "hasNoSerial": "Tiene número de serie",
+      "deliveryBySupplier": "Entregado por el proveedor",
+      "isSubcontractedItem": "Artículo subcontratado",
+      "isSaleItem": "Artículo de venta",
+      "itemGroup": "Grupo de producto",
+      "stockMeasurementUnit": "Unidad de medida",
+      "weightMeasurementUnit": "Unidad de medida del peso",
+      "purchaseMeasurementUnit": "Unidad de medida de compra",
+      "saletMeasurementUnit": "Unidad de medida de venta",
+      "isEquipment": "Es equipamiento",
+      "isFixedAsset": "Es activo fijo",
+      "equipment": "Equipos",
+      "brand": "Marca",
+      "count": "Cantidad",
+      "useFuel": "Usa combustible",
+      "equipmentType": "Tipo de equipo",
+      "equipmentModel": "Modelo del equipo",
+      "equipmentGroup": "Grupo del equipo",
+      "measurementUnit": "Consumo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) producto",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Purchase": "Compra",
+      "Material_transfer": "Transferencia de material",
+      "Material_issue": "Emisión de material",
+      "Manufacture": "Fabricante"
+    },
+    "tabs": {
+      "inventory": "Inventario",
+      "purchase": "Compra",
+      "sales": "Ventas"
+    }
+  }
+}

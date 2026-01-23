@@ -1,0 +1,29 @@
+{
+  "weather": {
+    "humidity": "Umidade",
+    "dew": "Ponto de Orvalho",
+    "temperature": "Temperatura (°C)",
+    "wind": "Vento",
+    "windSpeed": "Velocidade do vento",
+    "windDirection": "Direção do vento",
+    "tempByHour": "Temperatura por horas",
+    "windByHour": "Velocidade do vento por horas",
+    "winds": {
+      "n": "Norte",
+      "nne": "Norte - Norte Leste",
+      "ne": "Norte Leste",
+      "ene": "Leste - Norte Leste",
+      "e": "Leste",
+      "ese": "Leste - Sul Leste",
+      "se": "Sul Leste",
+      "sse": "Sul - Sul Leste",
+      "s": "Sul",
+      "sw": "Sul Oeste",
+      "wsw": "Oeste - Sul Oeste",
+      "w": "Oeste",
+      "wnw": "Oeste - Norte Oeste",
+      "nw": "Norte Oeste",
+      "nnw": "Norte - Norte Oeste"
+    }
+  }
+}

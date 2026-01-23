@@ -1,0 +1,38 @@
+{
+  "assetMovement": {
+    "notification": {
+      "save": "Movimento adicionado com sucesso",
+      "edit": "Movimento editado com sucesso",
+      "error": "Movimento removido com sucesso",
+      "errorError": "O movimento não pôde ser excluído",
+      "editError": "O movimento não pôde ser editado",
+      "saveError": "O movimento não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de movimentos"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Movimento de ativos",
+      "projectTask": "Tarefa",
+      "postedDate": "Data do movimento",
+      "mod": "Modificado",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "projectTask": "Tarefa",
+      "postedDate": "Data do movimento",
+      "assetMovementDetailList": "Ativos"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja eliminar esse movimento",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

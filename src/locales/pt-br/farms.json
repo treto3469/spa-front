@@ -1,0 +1,49 @@
+{
+  "farms": {
+    "notification": {
+      "save": "Fazenda adicionado com sucesso",
+      "edit": "Fazenda editado com sucesso",
+      "error": "Fazenda excluído com sucesso",
+      "errorError": "O fazenda não pôde ser excluído",
+      "editError": "O fazenda não pôde ser editado",
+      "saveError": "O fazenda não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de fazendas"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Fazendas",
+      "name": "Nome",
+      "action": "Ações",
+      "code": "Código",
+      "description": "Descrição",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar",
+      "unit": "Unidade"
+    },
+    "fields": {
+      "name": "Nome",
+      "code": "Código",
+      "description": "Descrição",
+      "hint": "Descrição da Fazenda",
+      "file": "Subir de Arquivo",
+      "mapping": "Seleção de Mapeamento de Propriedade",
+      "automatic": "Automática",
+      "nameUnit": "Unidade de Nome",
+      "unitCode": "Código da Unidade",
+      "areaTotal": "Área Total",
+      "cdTalhao": "Nome do Campo",
+      "cdZona": "Zona",
+      "descTalhao": "Descrição do Campo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse fazenda",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "recommendations": {
+    "notification": {
+      "save": "Address added successfully",
+      "edit": "Address edited successfully",
+      "error": "Address deleted successfully",
+      "errorError": "The address could not be deleted",
+      "editError": "The address could not be edited",
+      "saveError": "The address could not be saved",
+      "listError": "Error loading address list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Recommendations",
+      "name": "Name",
+      "action": "Actions",
+      "address1": "Address",
+      "mod": "Modified",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "address1": "Address 1",
+      "address2": "Address 2",
+      "city": "City",
+      "country": "Country",
+      "state": "State",
+      "zipCode": "Postal Code"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that address",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

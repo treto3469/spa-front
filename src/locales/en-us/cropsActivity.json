@@ -1,0 +1,56 @@
+{
+  "cropsActivity": {
+    "notification": {
+      "save": "Activity added successfully",
+      "edit": "Activity edited successfully",
+      "error": "Activity deleted successfully",
+      "errorError": "The activity could not be deleted",
+      "editError": "The activity could not be edited",
+      "saveError": "The activity could not be saved",
+      "listError": "Error loading activity list",
+      "dayError": "The final day must be greater than the initial.",
+      "dayMaxError": "Activities cannot be longer than {dayMax} days"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Activities",
+      "name": "Name",
+      "action": "Actions",
+      "crop": "Crop",
+      "priority": "Priority",
+      "startDay": "Start Day",
+      "endDay": "End Day",
+      "holidaysManagement": "Holidays Management",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "crop": "Crop",
+      "fieldTask": "Field Task",
+      "priority": "Priority",
+      "startDay": "Start Day",
+      "endDay": "End Day",
+      "holidaysManagement": "Holidays Management"
+    },
+    "select": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High",
+      "Urgent": "Urgent",
+      "Ignore_holidays": "Ignore holidays",
+      "Previous_business_day": "Previous business day",
+      "Next_business_day": "Next business day"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete this activity?",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

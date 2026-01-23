@@ -1,0 +1,44 @@
+{
+  "units": {
+    "notification": {
+      "save": "Unidad adicionado(a) satisfactoriamente",
+      "edit": "Unidad editado(a) satisfactoriamente",
+      "error": "Unidad eliminado(a) satisfactoriamente",
+      "errorError": "El unidad no pudo ser eliminado(a)",
+      "editError": "El unidad no pudo ser editado(a)",
+      "saveError": "El unidad no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de unidad"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Unidades",
+      "action": "Acciones",
+      "name": "Nombre",
+      "code": "Código",
+      "measurementUnitGroup": "Grupo",
+      "baseMeasurementUnit": "Unidad Base",
+      "factor": "Factor",
+      "isInteger": "Valor Entero",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "code": "Código",
+      "measurementUnitGroup": "Grupo",
+      "baseMeasurementUnit": "Unidad Base",
+      "factor": "Factor",
+      "isInteger": "Valor Entero"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) unidad",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

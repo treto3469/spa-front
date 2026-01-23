@@ -1,0 +1,56 @@
+{
+  "user": {
+    "notification": {
+      "save": "User successfully added",
+      "edit": "User successfully edited",
+      "error": "User successfully removed",
+      "errorError": "The user could not be deleted",
+      "editError": "The user could not be edited",
+      "saveError": "The user could not be saved",
+      "listError": "Error loading user list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Users",
+      "firstName": "Name",
+      "email": "Mail",
+      "mobileNo": "Cellular",
+      "isSgpaUser": "SGPA User",
+      "enabled": "Active",
+      "action": "Actions",
+      "mod": "Modified",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "firstName": "First Name",
+      "email": "Mail",
+      "mobileNo": "Cellular",
+      "isSgpaUser": "SGPA User",
+      "enabled": "Active",
+      "username": "User",
+      "birthDate": "Date of Birth",
+      "middleName": "Middle Name",
+      "lastName": "Last Name",
+      "language": "Language",
+      "phone": "Telephone",
+      "roles": "Roles",
+      "password": "Password"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that user",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "portuguese": "Portuguese",
+      "english": "English",
+      "spanish": "Spanish"
+    }
+  }
+}

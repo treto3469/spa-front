@@ -1,0 +1,58 @@
+{
+  "asset": {
+    "notification": {
+      "save": "Recurso adicionado com sucesso",
+      "edit": "Ativo editado com sucesso",
+      "error": "Recurso removido com sucesso",
+      "errorError": "O endereço não pôde ser excluído",
+      "editError": "O endereço não pôde ser editado",
+      "saveError": "O endereço não pôde ser salvo",
+      "listError": "Erro ao carregar a lista de ativos",
+      "dateError": "Ya existe un consumo para ese día"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Ativos",
+      "name": "Nome",
+      "assetOwner": "Proprietário do ativo",
+      "code": "Code",
+      "purchaseDate": "Data da compra",
+      "serialNo": "Número de série",
+      "count": "Quantidade",
+      "registrationDate": "Data",
+      "measureUnit": "Unit",
+      "new": "Novo consumo combustível",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "name": "Nome",
+      "assetOwner": "Proprietário do ativo",
+      "code": "Code",
+      "purchaseDate": "Data da compra",
+      "serialNo": "Número de série",
+      "item": "Produto",
+      "address": "Endereço",
+      "fuelConsumptionList": "Lista de consumo de combustível",
+      "count": "Quantidade",
+      "registrationDate": "Data",
+      "measureUnit": "Unit"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir esse ativo",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Company": "Empresa",
+      "Supplier": "Fornecedor",
+      "Customer": "Cliente"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "popupContent": {
+    "monitoring": {
+      "title": "Parcela:",
+      "subTitle": "Granja:",
+      "state": "Estado:",
+      "table": {
+        "title": "Tarea",
+        "areaPlan": "Área Planificada",
+        "areaWorked": "Área Trabajada",
+        "progress": "Progreso",
+        "total": "TOTAL"
+      }
+    }
+  }
+}

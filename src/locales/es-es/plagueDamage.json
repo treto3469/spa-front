@@ -1,0 +1,52 @@
+{
+  "plagueDamage": {
+    "notification": {
+      "save": "Daño adicionado(a) satisfactoriamente",
+      "edit": "Daño editado(a) satisfactoriamente",
+      "error": "Daño eliminado(a) satisfactoriamente",
+      "errorError": "La Daño no pudo ser eliminado(a)",
+      "editError": "La Daño no pudo ser editado(a)",
+      "saveError": "La Daño no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de Daño"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Daño",
+      "damageLocation": "Lugar del daño",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "title": "Titulo",
+      "description": "Descripción",
+      "damageLocation": "Lugar del daño"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Daño",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Roots": "Raíces",
+      "Buds": "Yemas",
+      "Stem": "Tallo",
+      "Flowers": "Flores",
+      "Fruits": "Frutos",
+      "Leaves": "Hojas",
+      "Pods": "Vainas",
+      "Petioles": "Pecíolos",
+      "Peduncles": "Pedúnculos",
+      "Seeds": "Semillas",
+      "Branches": "Ramas",
+      "Spike": "Espiga",
+      "Cob": "Mazorca",
+      "Grain": "Grano"
+    }
+  }
+}

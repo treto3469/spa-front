@@ -1,0 +1,16 @@
+{
+  "popupContent": {
+    "monitoring": {
+      "title": "Map:",
+      "subTitle": "Farm:",
+      "state": "State:",
+      "table": {
+        "title": "Task",
+        "areaPlan": "Planned Area",
+        "areaWorked": "Worked Area",
+        "progress": "Progress",
+        "total": "TOTAL"
+      }
+    }
+  }
+}

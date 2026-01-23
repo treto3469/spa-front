@@ -1,0 +1,31 @@
+{
+  "groupUnits": {
+    "notification": {
+      "groupUnitSaved": "Unit of measure group saved successfully!",
+      "groupUnitDeleted": "Unit of measure group successfully removed!",
+      "groupUnitError": "Error saving unit of measure group!",
+      "groupUnitRemoveError": "Error deleting unit of measure group"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Group",
+      "name": "Name",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "This group can contain assigned units of measurement that will also be eliminated, are you sure to eliminate them?",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

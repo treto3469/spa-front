@@ -1,0 +1,49 @@
+{
+  "farms": {
+    "notification": {
+      "save": "Granja adicionado(a) satisfactoriamente",
+      "edit": "Granja editado(a) satisfactoriamente",
+      "error": "Granja eliminado(a) satisfactoriamente",
+      "errorError": "La granja no pudo ser eliminado(a)",
+      "editError": "La granja no pudo ser editado(a)",
+      "saveError": "La granja no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de granjas"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Granjas",
+      "name": "Nombre",
+      "action": "Acciones",
+      "code": "Código",
+      "description": "Descripción",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar",
+      "unit": "Unidad"
+    },
+    "fields": {
+      "name": "Nombre",
+      "code": "Código",
+      "description": "Descripción",
+      "hint": "Descripción de la Granja",
+      "file": "Subir Archivo",
+      "mapping": "Selección de Mapeo de Propiedades",
+      "automatic": "Automatico",
+      "nameUnit": "Nombre Unidad",
+      "unitCode": "Codigo Unidad",
+      "areaTotal": "Área Total",
+      "cdTalhao": "Nombre del Campo",
+      "cdZona": "Zona",
+      "descTalhao": "Descripción del Campo"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) granja",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "plagueDamageVariants": {
+    "notification": {
+      "save": "Successfully added variant",
+      "edit": "Successfully edited variant",
+      "error": "Variant successfully removed",
+      "errorError": "The Variant could not be deleted",
+      "editError": "The Variant could not be edited",
+      "saveError": "The Variant could not be saved",
+      "listError": "Error loading variant list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Variant",
+      "cropStage": "Cultivation stage",
+      "mouthPiece": "Oral appliance",
+      "crop": "Cultivation",
+      "plagueStatus": "State of the plague",
+      "plagueDamage": "Pest damage",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "cropStage": "Cultivation stage",
+      "mouthPiece": "Oral appliance",
+      "image": "Image of damage",
+      "crop": "Cultivation",
+      "plagueStatus": "State of the plague",
+      "plagueDamage": "Pest damage",
+      "selectedDisease": "Select a Disease",
+      "selectedDiseaseVariant": "Select a variant",
+      "diseaseExposureVariantsList": "List of diseases",
+      "variety": "Variety"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that Variant",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Germination": "Germination",
+      "Sprouting": "Sprouting",
+      "Growing": "Growth",
+      "Flowering": "Flowering",
+      "Fruiting": "Fructification",
+      "Stingter_Sucker": "Chopper Sucker",
+      "Chewer": "Masticator",
+      "Licker": "Lamedor",
+      "Scratcher": "Scraper"
+    }
+  }
+}

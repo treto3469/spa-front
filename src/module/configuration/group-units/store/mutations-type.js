@@ -1,0 +1,1 @@
+export const SET_ALL_GROUPUNITS = 'SET_ALL_GROUPUNITS';

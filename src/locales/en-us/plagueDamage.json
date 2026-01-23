@@ -1,0 +1,52 @@
+{
+  "plagueDamage": {
+    "notification": {
+      "save": "Damage successfully added",
+      "edit": "Damage successfully edited",
+      "error": "Damage successfully removed",
+      "errorError": "Damage could not be removed",
+      "editError": "Damage could not be edited",
+      "saveError": "Damage could not be saved",
+      "listError": "Error loading the Damage list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Damage",
+      "damageLocation": "Place of damage",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "title": "Title",
+      "description": "Description",
+      "damageLocation": "Place of damage"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to eliminate that Damage",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Roots": "Roots",
+      "Buds": "Buds",
+      "Stem": "Stem",
+      "Flowers": "Flowers",
+      "Fruits": "Fruits",
+      "Leaves": "Leaves",
+      "Pods": "Pods",
+      "Petioles": "Petioles",
+      "Peduncles": "Peduncles",
+      "Seeds": "Seeds",
+      "Branches": "Branches",
+      "Spike": "Spike",
+      "Cob": "Cob",
+      "Grain": "Grain"
+    }
+  }
+}

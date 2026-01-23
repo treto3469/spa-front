@@ -1,0 +1,49 @@
+{
+  "role": {
+    "notification": {
+      "save": "Role added successfully",
+      "edit": "Role edited successfully",
+      "error": "Role successfully removed",
+      "errorError": "The role could not be deleted",
+      "editError": "The role could not be edited",
+      "saveError": "The role could not be saved",
+      "listError": "Error loading role list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Role",
+      "name": "Name",
+      "write": "Write",
+      "read": "Reading",
+      "action": "Actions",
+      "mod": "Modified",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that role",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Enterprise": "Company",
+      "Agriculture": "Agriculture",
+      "Analysis": "Analysis",
+      "Asset": "Active",
+      "Configuration": "Configuration",
+      "Inventory": "Inventory",
+      "Location": "Location",
+      "Nomenclature": "Nomenclature",
+      "Project": "Planning",
+      "Security": "Security"
+    }
+  }
+}

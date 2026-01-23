@@ -1,0 +1,58 @@
+{
+  "plagueDamageVariants": {
+    "notification": {
+      "save": "Variante adicionada com sucesso",
+      "edit": "Variante editada com sucesso",
+      "error": "Variante removida com sucesso",
+      "errorError": "Não foi possível excluir a variante",
+      "editError": "Não foi possível editar a variante",
+      "saveError": "Não foi possível salvar a variante",
+      "listError": "Erro ao carregar a lista de variantes"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Variant",
+      "cropStage": "Estágio de cultivo",
+      "mouthPiece": "Aparelho oral",
+      "crop": "Cultivo",
+      "plagueStatus": "Estado da praga",
+      "plagueDamage": "danos causados ​​por pragas",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "cropStage": "Estágio de cultivo",
+      "mouthPiece": "Aparelho oral",
+      "image": "Imagem do dano",
+      "crop": "Cultivo",
+      "plagueStatus": "Estado da praga",
+      "plagueDamage": "Danos causados ​​por pragas",
+      "selectedDisease": "Selecione uma doença",
+      "selectedDiseaseVariant": "Selecione uma variante",
+      "diseaseExposureVariantsList": "Listagem de doenças",
+      "variety": "Variedade"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir essa variante",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Germination": "Germinação",
+      "Sprouting": "Brotando",
+      "Growing": "Crescimento",
+      "Flowering": "Floração",
+      "Fruiting": "Frutificação",
+      "Stingter_Sucker": "Picador Sugador",
+      "Chewer": "Mastigador",
+      "Licker": "Lamedor",
+      "Scratcher": "Raspador"
+    }
+  }
+}

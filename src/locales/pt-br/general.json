@@ -1,0 +1,29 @@
+{
+  "general": {
+    "rules": {
+      "required": "O campo é obrigatório",
+      "length": "O número máximo de caracteres permitido é {limit}",
+      "multiSelectRule": "Você deve selecionar pelo menos um",
+      "numberInteger": "Deve ser um número inteiro",
+      "numberFraction": "O número não é válido",
+      "numberIntegerThanZero": "Deve ser um número inteiro e maior que zero",
+      "repetedOne": "O campo com {attrib} '{val}' já existe",
+      "repetedTwo": "O campo com {attrib} '{val}' ou {attrib1} '{val1}' já existe",
+      "lengthMin": "O número mínimo de caracteres permitidos é {limit}",
+      "passMisMatch": "As senhas não correspondem"
+    },
+    "select": {
+      "planningCycle": "Planejado",
+      "withoutUse": "Sem Planejamento",
+      "inProduction": "Em produção"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "text": {
+      "logout": "Saia",
+      "legend": "Lenda",
+      "selectAll": "Selecionar Tudo"
+    }
+  }
+}

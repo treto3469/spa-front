@@ -1,0 +1,38 @@
+{
+  "assetMovement": {
+    "notification": {
+      "save": "Movement successfully added",
+      "edit": "Movement successfully edited",
+      "error": "Movement successfully removed",
+      "errorError": "The movement could not be deleted",
+      "editError": "The movement could not be edited",
+      "saveError": "The movement could not be saved",
+      "listError": "Error loading movement list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Asset Movement",
+      "projectTask": "Task",
+      "postingDate": "Date of movement",
+      "mod": "Modified",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "projectTask": "Task",
+      "postingDate": "Date of movement",
+      "assetMovementDetailList": "Assets"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to eliminate that movement",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

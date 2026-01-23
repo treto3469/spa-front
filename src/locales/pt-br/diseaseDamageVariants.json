@@ -1,0 +1,66 @@
+{
+  "diseaseDamageVariants": {
+    "notification": {
+      "save": "Variante adicionada com sucesso",
+      "edit": "Variante editada com sucesso",
+      "error": "Variante removida com sucesso",
+      "errorError": "Não foi possível excluir a variante",
+      "editError": "Não foi possível editar a variante",
+      "saveError": "Não foi possível salvar a variante",
+      "listError": "Erro ao carregar a lista de variantes"
+    },
+    "table": {
+      "list": "Listagem {title}",
+      "title": "Variant",
+      "cropStage": "Estágio de cultivo",
+      "damageLocation": "Local do dano",
+      "causalAgent": "Nome científico do agente causal",
+      "crop": "Cultivo",
+      "action": "Ações",
+      "new": "Criar {name}",
+      "edit": "Editar {name}",
+      "view": "Olear {name}",
+      "delete": "Excluir",
+      "search": "Pesquisar"
+    },
+    "fields": {
+      "cropStage": "Estágio de cultivo",
+      "damageLocation": "Local do dano",
+      "image": "Image",
+      "crop": "Cultivo",
+      "causalAgent": "Nome científico do agente causal",
+      "diseaseExposureVariantsList": "Lista de doenças",
+      "selectedPlagueVariant": "Selecione uma praga",
+      "plagueDamageVariantsList": "Selecione uma variante",
+      "variety": "Variedade"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Tem certeza de que deseja excluir essa variante",
+      "cancel": "Cancelar",
+      "accept": "Aceitar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Germination": "Germinação",
+      "Sprouting": "Brotando",
+      "Growing": "Crescimento",
+      "Flowering": "Floração",
+      "Fruiting": "Frutificação",
+      "Roots": "Raízes",
+      "Buds": "Buds",
+      "Stem": "Haste",
+      "Flowers": "Flores",
+      "Fruits": "Frutas",
+      "Leaves": "Folhas",
+      "Pods": "Vagens",
+      "Petioles": "pecíolos",
+      "Peduncles": "Pedúnculos",
+      "Seeds": "Sementes",
+      "Branches": "Ramos",
+      "Spike": "Espigão",
+      "Cob": "Espiga",
+      "Grain": "Grão"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "maintenance": {
+    "notification": {
+      "save": "Maintenance added successfully",
+      "edit": "Maintenance edited successfully",
+      "error": "Maintenance successfully removed",
+      "errorError": "Maintenance could not be removed",
+      "editError": "Maintenance could not be edited",
+      "saveError": "Maintenance could not be saved",
+      "listError": "Error loading maintenance list",
+      "dateBetween": "Maintenance intersects with another date already inserted"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Maintenance",
+      "action": "Action",
+      "initDate": "Start date",
+      "endDate": "End date",
+      "asset": "Active",
+      "cropCycle": "Crop Cycle",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "initDate": "Start date",
+      "endDate": "End date",
+      "asset": "Active",
+      "cropCycle": "Crop Cycle"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to eliminate that maintenance",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    }
+  }
+}

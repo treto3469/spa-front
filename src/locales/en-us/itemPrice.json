@@ -1,0 +1,54 @@
+{
+  "itemPrice": {
+    "notification": {
+      "save": "Price successfully added",
+      "edit": "Price edited successfully",
+      "error": "Price successfully removed",
+      "errorError": "The price could not be deleted",
+      "editError": "The price could not be edited",
+      "saveError": "The price could not be saved",
+      "listError": "Error loading price list",
+      "validFromError": "The starting date is already within a previously selected range",
+      "validUptoError": "The end date is already within a previously selected range"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Product Prices",
+      "name": "Product Name",
+      "action": "Actions",
+      "currency": "Currency",
+      "notes": "Notes",
+      "validFrom": "Valid Date",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "notes": "Notes",
+      "reference": "Reference price",
+      "validFrom": "Valid from",
+      "validUpto": "Valid until",
+      "minimumQty": "Minimum quantity",
+      "rate": "Price",
+      "currency": "Currency",
+      "item": "Product",
+      "comments": "Comment",
+      "priceType": "Price of",
+      "hint": "Annotation on the price"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that price",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "buying": "Purchase",
+      "selling": "Selling"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+export default {
+    cropsList: [],
+    editOrAdd: false,
+    addButton: true,
+    itemSelected: {
+        id: '',
+        cropName: '',
+        cropType: '',
+        category: '',
+        scientificName: '',
+        period: 0,
+        varietyList: [],
+        agricultureTaskList: [],
+    },
+    defaultItem: {
+        id: '',
+        cropName: '',
+        cropType: '',
+        category: '',
+        scientificName: '',
+        period: 0,
+        varietyList: [],
+        agricultureTaskList: [],
+    },
+    variant: {
+        id: '',
+        crop: null,
+        resistant: false,
+        name: '',
+        color: '',
+        cropSpacing: 0,
+        cropSpacingUm: null,
+        rowSpacing: 0,
+        rowSpacingUm: null,
+        plantingArea: 0,
+        plantingAreaUm: null,
+        yield: 0,
+        yieldUm: null,
+        phenologicalStateList: []
+    }
+}

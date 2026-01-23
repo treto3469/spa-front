@@ -1,0 +1,29 @@
+{
+  "reportDashBoard": {
+    "statusTaskTitle": "Tarefa Estado",
+    "statusTask": "Estado",
+    "cropCycles": "Tarefa",
+    "lineCostTitle": "Custo por Tarefa",
+    "costTask": "Tarefa",
+    "areaTaskTitle": "Área Trabalhada",
+    "areaTask": "Área (ha)",
+    "costCurrency": "Moeda ({coin})",
+    "timeTaskStatus": {
+      "InTime": "Em Tempo",
+      "Warning": "Advertência",
+      "Delayed": "Atrasado"
+    },
+    "reports": {
+      "title": "Gerar Relatórios",
+      "generate": "Gerar",
+      "dates": "Intervalo de Datas",
+      "supplies": "Suprimentos",
+      "phenologicalEvolution": "Evolução fenológica",
+      "planedActivityGeneral": "Atividade Geral Planejada",
+      "planedActivityDetail": "Atividade Planejada Detalhado",
+      "varieties": "Distribuição de variedades do ciclo de cultivo",
+      "planedActivityRangeTime": "Atividade planejada no intervalo de tempo",
+      "planedActivityCross": "Executar tarefa por estado fenológico e localização"
+    }
+  }
+}

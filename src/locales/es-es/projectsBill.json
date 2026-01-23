@@ -1,0 +1,44 @@
+{
+  "projectsBill": {
+    "notification": {
+      "save": "Materiales adicionado(a) satisfactoriamente",
+      "edit": "Materiales editado(a) satisfactoriamente",
+      "error": "Materiales eliminado(a) satisfactoriamente",
+      "errorError": "El materiales no pudo ser eliminado(a)",
+      "editError": "El materiales no pudo ser editado(a)",
+      "saveError": "El materiales no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de materiales",
+      "deleteErrorUse": "Error no se puede borrar este material porque se usa en un apuntamiento"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Materiales",
+      "titleEquipment": "Equipos",
+      "titleMProduced": "Producción",
+      "titleMRequired": "Insumos",
+      "action": "Acciones",
+      "item": "Item",
+      "planRate": "Costo",
+      "planAmount": "Cantidad",
+      "planQuantity": "Dosis",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "item": "Item",
+      "planRate": "Costo",
+      "planAmount": "Cantidad",
+      "planQuantity": "Dosis"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) material",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

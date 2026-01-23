@@ -1,0 +1,58 @@
+{
+  "asset": {
+    "notification": {
+      "save": "Activo adicionado(a) satisfactoriamente",
+      "edit": "Activo editado(a) satisfactoriamente",
+      "error": "Activo eliminado(a) satisfactoriamente",
+      "errorError": "El dirección no pudo ser eliminado(a)",
+      "editError": "El dirección no pudo ser editado(a)",
+      "saveError": "El dirección no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de activos",
+      "dateError": "Ya existe un consumo para ese día"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Activos",
+      "name": "Nombre",
+      "assetOwner": "Propietario del activo",
+      "code": "Código",
+      "purchaseDate": "Fecha de compra",
+      "serialNo": "Número de serie",
+      "count": "Cantidad",
+      "registrationDate": "Fecha",
+      "measurementUnit": "Unidad",
+      "new": "Nuevo consumo combustible",
+      "action": "Acciones",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "assetOwner": "Propietario del activo",
+      "code": "Código",
+      "purchaseDate": "Fecha de compra",
+      "serialNo": "Número de serie",
+      "item": "Producto",
+      "address": "Dirección",
+      "fuelConsumptionList": "Lista de consumo de combustible",
+      "count": "Cantidad",
+      "registrationDate": "Fecha",
+      "measurementUnit": "Unidad"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) activo",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    },
+    "select": {
+      "Company": "Empresa",
+      "Supplier": "Proveedor",
+      "Customer": "Cliente"
+    }
+  }
+}

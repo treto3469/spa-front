@@ -1,0 +1,46 @@
+{
+  "plagueStatus": {
+    "notification": {
+      "save": "Status successfully added",
+      "edit": "Status edited successfully",
+      "error": "Status successfully removed",
+      "errorError": "The State could not be deleted",
+      "editError": "The State could not be edited",
+      "saveError": "The State could not be saved",
+      "listError": "Error loading Status list"
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Status",
+      "name": "Name",
+      "insectStatus": "Bug Status",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "insectStatus": "Bug Status",
+      "image": "Image of the state of the plague"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that State",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Egg": "Egg",
+      "Larvae": "Larva",
+      "Nymph": "Nymph",
+      "Pupa": "Pupa",
+      "Colony": "Colony",
+      "Adult": "Adult",
+      "Naiad": "Naiad"
+    }
+  }
+}

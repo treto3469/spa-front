@@ -1,0 +1,52 @@
+{
+  "diseaseCrop": {
+    "notification": {
+      "save": "Tasks added successfully",
+      "edit": "Tasks edited successfully",
+      "error": "Tasks successfully removed",
+      "errorError": "The Tasks could not be deleted",
+      "editError": "The Tasks could not be edited",
+      "saveError": "The Tasks could not be saved",
+      "listError": "Error loading the Tasks list",
+      "dayError": "The final day must be greater than the initial."
+    },
+    "table": {
+      "list": "List {title}",
+      "title": "Tasks",
+      "name": "Name",
+      "holidaysManagement": "Holidays",
+      "startDay": "Start Day",
+      "endDay": "End day",
+      "priority": "Priority",
+      "action": "Actions",
+      "new": "New {name}",
+      "edit": "Edit {name}",
+      "view": "View {name}",
+      "delete": "Delete",
+      "search": "Search"
+    },
+    "fields": {
+      "name": "Name",
+      "holidaysManagement": "Holidays",
+      "startDay": "Start day",
+      "endDay": "End day",
+      "priority": "Priority"
+    },
+    "dialog": {
+      "title": "Alert",
+      "message": "Are you sure you want to delete that Tasks",
+      "cancel": "Cancel",
+      "accept": "Accept",
+      "save": "Save"
+    },
+    "select": {
+      "Ignore_holidays": "Ignore holidays",
+      "Previous_business_day": "Previous business day",
+      "Next_business_day": "Next business day",
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High",
+      "Urgent": "Urgent"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "weather": {
+    "humidity": "Humidity",
+    "dew": "Dew point",
+    "temperature": "Temperature (°C)",
+    "wind": "Wind",
+    "windSpeed": "Wind Speed",
+    "windDirection": "Wind Direction",
+    "tempByHour": "Temperature by hours",
+    "windByHour": "Wind Speed by hours",
+    "winds": {
+      "n": "North",
+      "nne": "North - North East",
+      "ne": "North East",
+      "ene": "East - North East",
+      "e": "East",
+      "ese": "East - South East",
+      "se": "South East",
+      "sse": "South - South East",
+      "s": "South",
+      "sw": "South West",
+      "wsw": "West - South West",
+      "w": "West",
+      "wnw": "West - North West",
+      "nw": "North West",
+      "nnw": "North - North West"
+    }
+  }
+}

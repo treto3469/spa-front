@@ -1,0 +1,41 @@
+{
+  "itemGroup": {
+    "notification": {
+      "save": "Grupo adicionado(a) satisfactoriamente",
+      "edit": "Grupo editado(a) satisfactoriamente",
+      "error": "Grupo eliminado(a) satisfactoriamente",
+      "errorError": "El grupo no pudo ser eliminado(a)",
+      "editError": "El grupo no pudo ser editado(a)",
+      "saveError": "El grupo no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de grupo",
+      "cycleError": "La dependencia cíclica el Grupo padre es su hijo"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Grupo de Producto",
+      "name": "Nombre",
+      "action": "Acciones",
+      "isGroup": "Es Grupo",
+      "comments": "Comentario",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre",
+      "isGroup": "Es Grupo",
+      "comments": "Comentario",
+      "parent": "Pertenece a",
+      "hint": "Anotacion sobre El grupop de Producto"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) grupo",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}

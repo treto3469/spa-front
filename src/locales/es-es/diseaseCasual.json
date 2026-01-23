@@ -1,0 +1,35 @@
+{
+  "diseaseCasual": {
+    "notification": {
+      "save": "Agente causal adicionado(a) satisfactoriamente",
+      "edit": "Agente causal editado(a) satisfactoriamente",
+      "error": "Agente causal eliminado(a) satisfactoriamente",
+      "errorError": "El dirección no pudo ser eliminado(a)",
+      "editError": "El dirección no pudo ser editado(a)",
+      "saveError": "El dirección no pudo ser salvado(a)",
+      "listError": "Error cargando la lista de agente causal"
+    },
+    "table": {
+      "list": "Listado {title}",
+      "title": "Agente causal",
+      "name": "Nombre cientifico del agente causal",
+      "action": "Acciones",
+      "modify": "Modificado",
+      "new": "Nuevo {name}",
+      "edit": "Editar {name}",
+      "view": "Ver {name}",
+      "delete": "Eliminar",
+      "search": "Buscar"
+    },
+    "fields": {
+      "name": "Nombre cientifico del agente causal"
+    },
+    "dialog": {
+      "title": "Alerta",
+      "message": "Esta seguro que desea eliminar este(a) Agente causal",
+      "cancel": "Cancelar",
+      "accept": "Aceptar",
+      "save": "Salvar"
+    }
+  }
+}
